@@ -31,20 +31,6 @@ Dữ liệu nằm trong `questions.json` (trích từ tài liệu PDF ôn tập 
 
 Muốn sửa hoặc bổ sung câu hỏi, chỉ cần chỉnh `questions.json` (giữ nguyên cấu trúc `chapters → questions → options`), không phải đụng vào `index.html`.
 
-## Triển khai lên GitHub Pages
-
-1. Tạo repo mới trên GitHub (ví dụ `FoIS`), để **Public**.
-2. Bấm **Add file → Upload files**, kéo 3 file vào rồi **Commit changes**:
-   - `index.html`
-   - `questions.json`
-   - `README.md`
-3. Vào **Settings → Pages**. Ở mục **Build and deployment**, chọn **Source: Deploy from a branch**, **Branch: `main`**, thư mục **`/ (root)`**, rồi **Save**.
-4. Đợi 1–2 phút (xem tiến trình ở tab **Actions**). Trang sẽ có địa chỉ dạng:
-
-   `https://<tên-tài-khoản>.github.io/<tên-repo>/`
-
-Mỗi lần commit mới vào `main`, Pages tự build lại. Nếu vẫn thấy bản cũ, nhấn **Ctrl+F5** để bỏ cache trình duyệt.
-
 ### Chạy thử trên máy
 
 Mở `index.html` trực tiếp bằng trình duyệt sẽ **không** đọc được `questions.json`. Hãy chạy một máy chủ cục bộ trong thư mục chứa file:
@@ -58,3 +44,5 @@ rồi mở `http://localhost:8000`.
 ## Công nghệ
 
 HTML, CSS và JavaScript thuần (không thư viện), dữ liệu bằng JSON, lưu câu sai bằng LocalStorage, triển khai bằng GitHub Pages. Font: Be Vietnam Pro và JetBrains Mono (Google Fonts).
+MADE BY ICYR4ZO
+DO NOT REDISTRIBUTE
