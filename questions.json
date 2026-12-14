@@ -1,12 +1,13 @@
 {
   "title": "Ôn tập Cơ sở An toàn Thông tin – AWS301",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "language": "vi",
-  "source": "Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301 - Studocu.pdf",
+  "source": "Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301 - Studocu.pdf + On_tap11_CSATTT.docx",
   "notes": [
     "Câu hỏi được trích xuất và chia thành 5 chương theo chủ đề để dùng cho website luyện tập.",
     "Đáp án được lấy từ phương án tô đỏ trong tài liệu khi có đánh dấu.",
-    "Một số câu trong PDF không có phương án được đánh dấu; các câu đó để answer = null, không tự đoán đáp án."
+    "Một số câu trong PDF không có phương án được đánh dấu; các câu đó để answer = null, không tự đoán đáp án.",
+    "Chương 6 gồm 153 câu bổ sung từ file On_tap11_CSATTT.docx (15 phần). Đáp án và giải thích lấy từ mục II của file, đã đối chiếu khớp với nội dung từng lựa chọn; không câu nào trùng với 5 chương trước."
   ],
   "chapters": [
     {
@@ -12157,6 +12158,4091 @@
           ],
           "answer": "D",
           "explanation": "Đáp án D đúng: Được sử dụng để cập nhật thông tin lưu trong CSDL bảo mật (chủ yếu là soạn thảo các chính sách bảo mật) và thực hiện thao tác bảo vệ một trường nào đó trong CSDL để đảm bảo tối đa tính bảo mật, thông tin được trao đổi."
+        }
+      ]
+    },
+    {
+      "id": "chuong-6",
+      "title": "Ôn tập 11: tổng hợp 15 phần",
+      "description": "Câu hỏi bổ sung từ file On_tap11_CSATTT.docx, chia theo 15 phần từ tổng quan ATTT đến các loại hệ thống thông tin. Mỗi câu ghi rõ phần trong trường \"part\".",
+      "parts": [
+        {
+          "title": "Phần 1: Tổng quan an toàn thông tin",
+          "tips": [
+            "CIA: bí mật (không bị đọc trộm), toàn vẹn (không bị sửa), sẵn sàng (dùng được khi cần).",
+            "4 dạng tấn công: Interceptions = chặn bắt, nghe lén (mất bí mật); Modifications = sửa đổi (mất toàn vẹn); Fabrications = giả mạo, tạo thông tin giả (mất xác thực, toàn vẹn); Interruptions = làm gián đoạn (mất sẵn sàng).",
+            "3 lớp phòng vệ: Plant Security, Network Security, System Integrity (không phải System Security)."
+          ]
+        },
+        {
+          "title": "Phần 2: 7 vùng cơ sở hạ tầng CNTT",
+          "tips": [
+            "Người dùng: lừa đảo. Máy trạm: mã độc. LAN: nghe lén. LAN-to-WAN: rà quét cổng. WAN: DoS/DDoS. Truy nhập từ xa: vét cạn mật khẩu. Hệ thống/ứng dụng: khai thác lỗ hổng."
+          ]
+        },
+        {
+          "title": "Phần 3: Phần mềm độc hại",
+          "tips": [
+            "Virus cần tệp chủ và người dùng kích hoạt. Worm (sâu) tự lây qua mạng. Trojan giả làm phần mềm tốt. Logic bomb nằm im chờ điều kiện. Zombie bị điều khiển từ xa, nhiều zombie = botnet.",
+            "Tự nhân bản: virus, worm, zombie. Không tự nhân bản: trojan, logic bomb, back door, spyware, adware."
+          ]
+        },
+        {
+          "title": "Phần 4: Tấn công DoS / DDoS",
+          "tips": [
+            "Logic (lỗi phần mềm): Ping of Death, Teardrop, Land. Flooding (gửi thật nhiều): SYN flood, Smurf, UDP flood, ICMP flood.",
+            "Ping of Death = 1 gói quá cỡ. Smurf = giả địa chỉ nạn nhân, gửi broadcast. DoS = làm người dùng hợp pháp không dùng được tài nguyên; DDoS = từ nhiều máy."
+          ]
+        },
+        {
+          "title": "Phần 5: Kỹ thuật xã hội",
+          "tips": [
+            "Phishing: dụ bấm link giả. Pharming: gõ đúng địa chỉ vẫn bị dẫn sang trang giả."
+          ]
+        },
+        {
+          "title": "Phần 6: Phát hiện tấn công, xâm nhập",
+          "tips": [
+            "Chữ ký: đúng cao với tấn công đã biết, ít báo sai, không bắt được tấn công mới. Bất thường: bắt được tấn công mới, hay báo sai."
+          ]
+        },
+        {
+          "title": "Phần 7: Mã hóa và mã hóa đối xứng",
+          "tips": [
+            "Đối xứng: DES, 3-DES, AES, RC4, RC5, IDEA, Blowfish. Nhanh nhưng khó phân phối khóa.",
+            "DES: khối 64 bit, khóa 56 bit (nhập 64), 16 vòng, 16 khóa phụ 48 bit. AES: khối 128 bit; khóa 128/192/256 = 10/12/14 vòng. IDEA: khóa 128 bit, khối 64 bit."
+          ]
+        },
+        {
+          "title": "Phần 8: Mã hóa khóa công khai và RSA",
+          "tips": [
+            "Công khai: RSA, ElGamal, ECC, Diffie-Hellman (trao đổi khóa), DSA (chỉ ký). Dễ phân phối khóa nhưng chậm.",
+            "Giữ bí mật: dùng khóa của NGƯỜI NHẬN (công khai để mã hóa, riêng để giải). Ký số: dùng khóa của NGƯỜI GỬI (riêng để ký, công khai để kiểm tra).",
+            "RSA: n = p × q; p, q dài khoảng một nửa n; e nguyên tố cùng nhau với Φ(n); d là nghịch đảo của e."
+          ]
+        },
+        {
+          "title": "Phần 9: Hàm băm",
+          "tips": [
+            "MD5 = 128 bit (khối vào 512 bit), SHA-1 = 160 bit, SHA-256 = 256 bit. Băm là một chiều, không phải mã hóa."
+          ]
+        },
+        {
+          "title": "Phần 10: PGP",
+          "tips": [
+            "PGP là phần mềm/chuẩn mã hóa lai, không phải một thuật toán. Bí mật = khóa phiên đối xứng; khóa phiên được bọc bằng khóa công khai người nhận. Xác thực = chữ ký số."
+          ]
+        },
+        {
+          "title": "Phần 11: Chứng chỉ số và PKI",
+          "tips": [
+            "CA cấp, RA đăng ký và xác minh, LRA là RA cục bộ, CRL là danh sách thu hồi."
+          ]
+        },
+        {
+          "title": "Phần 12: Điều khiển truy nhập và mô hình bảo mật",
+          "tips": [
+            "DAC: chủ sở hữu cấp quyền (phổ biến nhất, dễ bị trojan). MAC: theo độ nhạy cảm. RBAC: theo vai trò. Rule-based: theo luật (firewall).",
+            "Bell-LaPadula (bí mật): đọc xuống, ghi lên. Biba (toàn vẹn): đọc lên, ghi xuống."
+          ]
+        },
+        {
+          "title": "Phần 13: Xác thực người dùng",
+          "tips": [
+            "Cái bạn biết (mật khẩu, PIN), cái bạn có (token, thẻ), cái thuộc về bạn (vân tay, khuôn mặt). Sinh trắc học: nhược điểm chính là đắt."
+          ]
+        },
+        {
+          "title": "Phần 14: Quản lý an toàn thông tin",
+          "tips": [
+            "Trọng tâm là quản lý rủi ro. Chu trình PDCA. Chuẩn ISO/IEC 27000."
+          ]
+        },
+        {
+          "title": "Phần 15: Các loại hệ thống thông tin",
+          "tips": [
+            "TPS: nhân viên. MIS: quản lý bộ phận. DSS: quản lý cao cấp. ESS: giám đốc điều hành."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "q467",
+          "sourceQuestionNumber": 1,
+          "part": "Phần 1: Tổng quan an toàn thông tin",
+          "question": "Tính toàn vẹn liên quan đến ... và ... của dữ liệu.",
+          "options": [
+            {
+              "id": "A",
+              "text": "tính hợp lệ (validity) ... sự chính xác (accuracy)"
+            },
+            {
+              "id": "B",
+              "text": "tính hợp lệ (validity) ... sự chính xác (rigorous)"
+            },
+            {
+              "id": "C",
+              "text": "sự hợp pháp (legalization) ... sự chính xác (accuracy)"
+            },
+            {
+              "id": "D",
+              "text": "sự hợp pháp (legalization) ... sự chính xác (rigorous)"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: tính hợp lệ (validity) ... sự chính xác (accuracy). accuracy là danh từ \"độ chính xác\"; rigorous là tính từ \"nghiêm ngặt\" nên không điền được."
+        },
+        {
+          "id": "q468",
+          "sourceQuestionNumber": 2,
+          "part": "Phần 1: Tổng quan an toàn thông tin",
+          "question": "Ba thuộc tính cơ bản của an toàn thông tin là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Bí mật, xác thực, chống chối bỏ"
+            },
+            {
+              "id": "B",
+              "text": "Sẵn sàng, tin cậy, hiệu năng"
+            },
+            {
+              "id": "C",
+              "text": "Toàn vẹn, xác thực, kiểm toán"
+            },
+            {
+              "id": "D",
+              "text": "Bí mật, toàn vẹn, sẵn sàng"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Bí mật, toàn vẹn, sẵn sàng. Mẹo nhớ CIA: Confidentiality, Integrity, Availability."
+        },
+        {
+          "id": "q469",
+          "sourceQuestionNumber": 3,
+          "part": "Phần 1: Tổng quan an toàn thông tin",
+          "question": "Dạng tấn công giả mạo thông tin, thường để đánh lừa người dùng thông thường là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Interceptions"
+            },
+            {
+              "id": "B",
+              "text": "Fabrications"
+            },
+            {
+              "id": "C",
+              "text": "Interruptions"
+            },
+            {
+              "id": "D",
+              "text": "Modifications"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Fabrications."
+        },
+        {
+          "id": "q470",
+          "sourceQuestionNumber": 4,
+          "part": "Phần 1: Tổng quan an toàn thông tin",
+          "question": "Tấn công sửa đổi thông tin (Modifications) là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Chặn và thay đổi nội dung thông tin, phá vỡ tính toàn vẹn"
+            },
+            {
+              "id": "B",
+              "text": "Tạo thông tin giả từ một nguồn không tồn tại, không đụng đến dữ liệu thật"
+            },
+            {
+              "id": "C",
+              "text": "Làm hệ thống ngừng phục vụ, phá vỡ tính sẵn sàng"
+            },
+            {
+              "id": "D",
+              "text": "Chỉ nghe lén nội dung, phá vỡ tính bí mật"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Chặn và thay đổi nội dung thông tin, phá vỡ tính toàn vẹn."
+        },
+        {
+          "id": "q471",
+          "sourceQuestionNumber": 5,
+          "part": "Phần 1: Tổng quan an toàn thông tin",
+          "question": "Tấn công gây ngắt quãng (Interruptions) là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Làm gián đoạn hệ thống hoặc đường truyền, phá vỡ tính sẵn sàng"
+            },
+            {
+              "id": "B",
+              "text": "Đọc trộm thông tin, phá vỡ tính bí mật"
+            },
+            {
+              "id": "C",
+              "text": "Giả danh người gửi, phá vỡ tính xác thực"
+            },
+            {
+              "id": "D",
+              "text": "Thay đổi nội dung thông điệp, phá vỡ tính toàn vẹn"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Làm gián đoạn hệ thống hoặc đường truyền, phá vỡ tính sẵn sàng. Ví dụ điển hình: DoS."
+        },
+        {
+          "id": "q472",
+          "sourceQuestionNumber": 6,
+          "part": "Phần 1: Tổng quan an toàn thông tin",
+          "question": "Tấn công nghe lén, chặn bắt thông tin (Interceptions) là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Tạo ra thông tin giả đưa vào hệ thống"
+            },
+            {
+              "id": "B",
+              "text": "Xóa hoặc làm hỏng đường truyền"
+            },
+            {
+              "id": "C",
+              "text": "Truy cập trái phép để đọc thông tin, phá vỡ tính bí mật"
+            },
+            {
+              "id": "D",
+              "text": "Thay đổi dữ liệu lưu trên máy chủ"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Truy cập trái phép để đọc thông tin, phá vỡ tính bí mật."
+        },
+        {
+          "id": "q473",
+          "sourceQuestionNumber": 7,
+          "part": "Phần 1: Tổng quan an toàn thông tin",
+          "question": "Dạng tấn công chặn bắt thông tin truyền trên mạng để sửa đổi hoặc lạm dụng là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Modifications"
+            },
+            {
+              "id": "B",
+              "text": "Fabrications"
+            },
+            {
+              "id": "C",
+              "text": "Interceptions"
+            },
+            {
+              "id": "D",
+              "text": "Interruptions"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Interceptions. Bẫy: chữ \"sửa đổi\" dễ làm chọn Modifications. Từ khóa là \"chặn bắt\"."
+        },
+        {
+          "id": "q474",
+          "sourceQuestionNumber": 8,
+          "part": "Phần 1: Tổng quan an toàn thông tin",
+          "question": "Các lớp phòng vệ điển hình để đảm bảo ATTT và an toàn HTTT là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Plant Security, Network Security, System Integrity"
+            },
+            {
+              "id": "B",
+              "text": "Physical Security, Network Security, System Integrity"
+            },
+            {
+              "id": "C",
+              "text": "Plant Security, Virtual Private Network, System Integrity"
+            },
+            {
+              "id": "D",
+              "text": "Plant Security, Network Security, System Security"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Plant Security, Network Security, System Integrity."
+        },
+        {
+          "id": "q475",
+          "sourceQuestionNumber": 9,
+          "part": "Phần 2: 7 vùng cơ sở hạ tầng CNTT",
+          "question": "7 vùng cơ sở hạ tầng CNTT gồm:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Người dùng, máy trạm, LAN, LAN-to-WAN, WAN, truy nhập từ xa, hệ thống/ứng dụng"
+            },
+            {
+              "id": "B",
+              "text": "Máy trạm, máy chủ, router, switch, tường lửa, VPN, cơ sở dữ liệu"
+            },
+            {
+              "id": "C",
+              "text": "Vật lý, liên kết dữ liệu, mạng, giao vận, phiên, trình diễn, ứng dụng"
+            },
+            {
+              "id": "D",
+              "text": "Người dùng, máy trạm, LAN, MAN, WAN, Internet, đám mây"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Người dùng, máy trạm, LAN, LAN-to-WAN, WAN, truy nhập từ xa, hệ thống/ứng dụng. Công dụng: Người dùng (người sử dụng hệ thống); Máy trạm (thiết bị làm việc); LAN (mạng nội bộ); LAN-to-WAN (ranh giới, đặt tường lửa, router); WAN (kết nối diện rộng); Truy nhập từ xa (vào từ bên ngoài, thường qua VPN); Hệ thống/ứng dụng (máy chủ, CSDL, ứng dụng). Đừng nhầm với 7 tầng OSI."
+        },
+        {
+          "id": "q476",
+          "sourceQuestionNumber": 10,
+          "part": "Phần 2: 7 vùng cơ sở hạ tầng CNTT",
+          "question": "Các đe dọa với vùng người dùng bao gồm:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Lỗ hổng trên router và tường lửa"
+            },
+            {
+              "id": "B",
+              "text": "Thăm dò và rà quét trái phép cổng dịch vụ"
+            },
+            {
+              "id": "C",
+              "text": "Coi nhẹ hoặc vi phạm chính sách an toàn; đưa CD/DVD/USB chứa file cá nhân vào hệ thống; thiếu ý thức an toàn"
+            },
+            {
+              "id": "D",
+              "text": "Tấn công DDoS vào đường truyền diện rộng"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Coi nhẹ hoặc vi phạm chính sách an toàn; đưa CD/DVD/USB chứa file cá nhân vào hệ thống; thiếu ý thức an toàn."
+        },
+        {
+          "id": "q477",
+          "sourceQuestionNumber": 11,
+          "part": "Phần 2: 7 vùng cơ sở hạ tầng CNTT",
+          "question": "Các đe dọa với vùng máy trạm là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Truy nhập trái phép vào máy trạm, lỗ hổng hệ điều hành và phần mềm, mã độc, dùng USB hoặc tải file"
+            },
+            {
+              "id": "B",
+              "text": "Nghe lén dữ liệu trên đường truyền của nhà cung cấp"
+            },
+            {
+              "id": "C",
+              "text": "Rà quét cổng trên router biên"
+            },
+            {
+              "id": "D",
+              "text": "Truy nhập trái phép vào trung tâm dữ liệu"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Truy nhập trái phép vào máy trạm, lỗ hổng hệ điều hành và phần mềm, mã độc, dùng USB hoặc tải file."
+        },
+        {
+          "id": "q478",
+          "sourceQuestionNumber": 12,
+          "part": "Phần 2: 7 vùng cơ sở hạ tầng CNTT",
+          "question": "Các đe dọa với vùng mạng LAN là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Truy nhập trái phép vào LAN và máy chủ, lỗ hổng phần mềm máy chủ, người dùng giả mạo trong WLAN"
+            },
+            {
+              "id": "B",
+              "text": "Mất điện thoại khi đang đi công tác"
+            },
+            {
+              "id": "C",
+              "text": "Người dùng quên mật khẩu email cá nhân"
+            },
+            {
+              "id": "D",
+              "text": "Nghe lén trên đường truyền của nhà cung cấp dịch vụ"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Truy nhập trái phép vào LAN và máy chủ, lỗ hổng phần mềm máy chủ, người dùng giả mạo trong WLAN."
+        },
+        {
+          "id": "q479",
+          "sourceQuestionNumber": 13,
+          "part": "Phần 2: 7 vùng cơ sở hạ tầng CNTT",
+          "question": "Các đe dọa với vùng LAN-to-WAN là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Thăm dò, rà quét cổng, truy nhập trái phép, lỗ hổng router và tường lửa, tải file không rõ nguồn"
+            },
+            {
+              "id": "B",
+              "text": "Ổ cứng máy trạm bị đầy"
+            },
+            {
+              "id": "C",
+              "text": "Giả mạo người dùng trong WLAN nội bộ"
+            },
+            {
+              "id": "D",
+              "text": "Người dùng viết mật khẩu ra giấy"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Thăm dò, rà quét cổng, truy nhập trái phép, lỗ hổng router và tường lửa, tải file không rõ nguồn."
+        },
+        {
+          "id": "q480",
+          "sourceQuestionNumber": 14,
+          "part": "Phần 2: 7 vùng cơ sở hạ tầng CNTT",
+          "question": "Các đe dọa với vùng WAN là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Truy nhập vật lý vào phòng làm việc"
+            },
+            {
+              "id": "B",
+              "text": "Thiếu ý thức chấp hành chính sách"
+            },
+            {
+              "id": "C",
+              "text": "DoS, DDoS, nghe lén dữ liệu truyền, mã độc và tấn công từ Internet"
+            },
+            {
+              "id": "D",
+              "text": "Người dùng cắm USB vào máy trạm"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: DoS, DDoS, nghe lén dữ liệu truyền, mã độc và tấn công từ Internet."
+        },
+        {
+          "id": "q481",
+          "sourceQuestionNumber": 15,
+          "part": "Phần 2: 7 vùng cơ sở hạ tầng CNTT",
+          "question": "Các đe dọa với vùng truy nhập từ xa là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Giả mạo người dùng trong mạng dây nội bộ"
+            },
+            {
+              "id": "B",
+              "text": "Đưa đĩa CD cá nhân vào máy cơ quan"
+            },
+            {
+              "id": "C",
+              "text": "Dò mật khẩu, truy nhập trái phép, lộ dữ liệu do không mã hóa hoặc mất thiết bị"
+            },
+            {
+              "id": "D",
+              "text": "Cháy nổ trong phòng máy chủ"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Dò mật khẩu, truy nhập trái phép, lộ dữ liệu do không mã hóa hoặc mất thiết bị."
+        },
+        {
+          "id": "q482",
+          "sourceQuestionNumber": 16,
+          "part": "Phần 2: 7 vùng cơ sở hạ tầng CNTT",
+          "question": "Các đe dọa với vùng hệ thống và ứng dụng là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Truy nhập trái phép vào trung tâm dữ liệu và máy chủ, lỗ hổng HĐH máy chủ và ứng dụng, DoS, mất dữ liệu"
+            },
+            {
+              "id": "B",
+              "text": "Người dùng tải nhạc trên máy trạm"
+            },
+            {
+              "id": "C",
+              "text": "Lỗ hổng trên modem gia đình"
+            },
+            {
+              "id": "D",
+              "text": "Nghe lén sóng WiFi công cộng"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Truy nhập trái phép vào trung tâm dữ liệu và máy chủ, lỗ hổng HĐH máy chủ và ứng dụng, DoS, mất dữ liệu."
+        },
+        {
+          "id": "q483",
+          "sourceQuestionNumber": 17,
+          "part": "Phần 2: 7 vùng cơ sở hạ tầng CNTT",
+          "question": "Vùng người dùng dễ bị tấn công gì nhất?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Tràn bộ đệm trên máy chủ"
+            },
+            {
+              "id": "B",
+              "text": "SYN flood"
+            },
+            {
+              "id": "C",
+              "text": "Rà quét cổng router"
+            },
+            {
+              "id": "D",
+              "text": "Kỹ thuật xã hội (phishing, lừa lấy mật khẩu)"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Kỹ thuật xã hội (phishing, lừa lấy mật khẩu)."
+        },
+        {
+          "id": "q484",
+          "sourceQuestionNumber": 18,
+          "part": "Phần 2: 7 vùng cơ sở hạ tầng CNTT",
+          "question": "Vùng máy trạm dễ bị tấn công gì nhất?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Nghe lén đường cáp quang liên tỉnh"
+            },
+            {
+              "id": "B",
+              "text": "Mã độc (virus, sâu, trojan) và truy nhập trái phép"
+            },
+            {
+              "id": "C",
+              "text": "SQL injection vào cơ sở dữ liệu"
+            },
+            {
+              "id": "D",
+              "text": "DDoS đường truyền WAN"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Mã độc (virus, sâu, trojan) và truy nhập trái phép."
+        },
+        {
+          "id": "q485",
+          "sourceQuestionNumber": 19,
+          "part": "Phần 2: 7 vùng cơ sở hạ tầng CNTT",
+          "question": "Vùng mạng LAN dễ bị tấn công gì nhất?",
+          "options": [
+            {
+              "id": "A",
+              "text": "DDoS từ botnet bên ngoài"
+            },
+            {
+              "id": "B",
+              "text": "Pharming bằng đầu độc DNS công cộng"
+            },
+            {
+              "id": "C",
+              "text": "Nghe lén, truy nhập trái phép, giả mạo người dùng trong WLAN"
+            },
+            {
+              "id": "D",
+              "text": "Trộm thiết bị của người làm việc từ xa"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Nghe lén, truy nhập trái phép, giả mạo người dùng trong WLAN."
+        },
+        {
+          "id": "q486",
+          "sourceQuestionNumber": 20,
+          "part": "Phần 2: 7 vùng cơ sở hạ tầng CNTT",
+          "question": "Vùng LAN-to-WAN dễ bị tấn công gì nhất?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Thăm dò, rà quét cổng và xâm nhập qua lỗ hổng tường lửa, router"
+            },
+            {
+              "id": "B",
+              "text": "Người dùng cắm USB"
+            },
+            {
+              "id": "C",
+              "text": "Sao chép trộm ổ cứng máy chủ"
+            },
+            {
+              "id": "D",
+              "text": "Lây macro virus qua tài liệu nội bộ"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Thăm dò, rà quét cổng và xâm nhập qua lỗ hổng tường lửa, router."
+        },
+        {
+          "id": "q487",
+          "sourceQuestionNumber": 21,
+          "part": "Phần 2: 7 vùng cơ sở hạ tầng CNTT",
+          "question": "Vùng mạng WAN dễ bị tấn công gì nhất?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Lừa lấy mật khẩu qua điện thoại nội bộ"
+            },
+            {
+              "id": "B",
+              "text": "Cắm USB nhiễm mã độc"
+            },
+            {
+              "id": "C",
+              "text": "DoS, DDoS và nghe lén dữ liệu trên đường truyền"
+            },
+            {
+              "id": "D",
+              "text": "Bom logic trong phần mềm kế toán"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: DoS, DDoS và nghe lén dữ liệu trên đường truyền."
+        },
+        {
+          "id": "q488",
+          "sourceQuestionNumber": 22,
+          "part": "Phần 2: 7 vùng cơ sở hạ tầng CNTT",
+          "question": "Vùng hệ thống/ứng dụng dễ bị tấn công gì nhất?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Giả mạo điểm phát WiFi"
+            },
+            {
+              "id": "B",
+              "text": "Khai thác lỗ hổng HĐH, ứng dụng (tràn bộ đệm, SQL injection)"
+            },
+            {
+              "id": "C",
+              "text": "Nghe lén cuộc gọi của nhân viên"
+            },
+            {
+              "id": "D",
+              "text": "Nhìn trộm màn hình ở quán cà phê"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Khai thác lỗ hổng HĐH, ứng dụng (tràn bộ đệm, SQL injection)."
+        },
+        {
+          "id": "q489",
+          "sourceQuestionNumber": 23,
+          "part": "Phần 2: 7 vùng cơ sở hạ tầng CNTT",
+          "question": "Vùng nào dễ bị tấn công vét cạn (brute force) nhất?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Vùng người dùng"
+            },
+            {
+              "id": "B",
+              "text": "Vùng truy cập từ xa"
+            },
+            {
+              "id": "C",
+              "text": "Vùng mạng LAN-to-WAN"
+            },
+            {
+              "id": "D",
+              "text": "Vùng hệ thống/ứng dụng"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Vùng truy cập từ xa."
+        },
+        {
+          "id": "q490",
+          "sourceQuestionNumber": 24,
+          "part": "Phần 2: 7 vùng cơ sở hạ tầng CNTT",
+          "question": "Vì sao vùng truy cập từ xa dễ bị vét cạn?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Vì không bao giờ yêu cầu mật khẩu"
+            },
+            {
+              "id": "B",
+              "text": "Vì không thể đặt tường lửa"
+            },
+            {
+              "id": "C",
+              "text": "Vì mọi dữ liệu truyền đều không mã hóa được"
+            },
+            {
+              "id": "D",
+              "text": "Vì mở cổng đăng nhập (VPN, SSH, Remote Desktop) ra Internet nên kẻ tấn công thử mật khẩu liên tục được"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Vì mở cổng đăng nhập (VPN, SSH, Remote Desktop) ra Internet nên kẻ tấn công thử mật khẩu liên tục được."
+        },
+        {
+          "id": "q491",
+          "sourceQuestionNumber": 25,
+          "part": "Phần 2: 7 vùng cơ sở hạ tầng CNTT",
+          "question": "Cách phòng chống tấn công vét cạn là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Mật khẩu mạnh, khóa tài khoản sau nhiều lần sai, xác thực đa yếu tố"
+            },
+            {
+              "id": "B",
+              "text": "Dùng SYN cache"
+            },
+            {
+              "id": "C",
+              "text": "Tăng băng thông đường truyền"
+            },
+            {
+              "id": "D",
+              "text": "Tắt tính năng ghi nhật ký"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Mật khẩu mạnh, khóa tài khoản sau nhiều lần sai, xác thực đa yếu tố."
+        },
+        {
+          "id": "q492",
+          "sourceQuestionNumber": 26,
+          "part": "Phần 2: 7 vùng cơ sở hạ tầng CNTT",
+          "question": "Nguy cơ bị tấn công DoS và DDoS thường gặp ở vùng nào?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Vùng máy trạm"
+            },
+            {
+              "id": "B",
+              "text": "Vùng mạng WAN"
+            },
+            {
+              "id": "C",
+              "text": "Vùng mạng LAN-to-WAN"
+            },
+            {
+              "id": "D",
+              "text": "Vùng mạng LAN"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Vùng mạng WAN."
+        },
+        {
+          "id": "q493",
+          "sourceQuestionNumber": 27,
+          "part": "Phần 3: Phần mềm độc hại",
+          "question": "Khác biệt cơ bản của vi rút và sâu là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Vi rút có khả năng tự lây lan mà không cần tương tác của người dùng"
+            },
+            {
+              "id": "B",
+              "text": "Vi rút có khả năng phá hoại lớn hơn"
+            },
+            {
+              "id": "C",
+              "text": "Sâu có khả năng tự lây lan mà không cần tương tác của người dùng"
+            },
+            {
+              "id": "D",
+              "text": "Sâu có khả năng phá hoại lớn hơn"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Sâu có khả năng tự lây lan mà không cần tương tác của người dùng. Worm = sâu."
+        },
+        {
+          "id": "q494",
+          "sourceQuestionNumber": 28,
+          "part": "Phần 3: Phần mềm độc hại",
+          "question": "Để lây nhiễm và hoạt động, vi rút thường cần:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Gắn vào chương trình hoặc tệp chủ và được người dùng kích hoạt"
+            },
+            {
+              "id": "B",
+              "text": "Một máy chủ điều khiển từ xa"
+            },
+            {
+              "id": "C",
+              "text": "Chỉ cần kết nối mạng, không cần tệp chủ"
+            },
+            {
+              "id": "D",
+              "text": "Quyền truy nhập vật lý vào máy"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Gắn vào chương trình hoặc tệp chủ và được người dùng kích hoạt."
+        },
+        {
+          "id": "q495",
+          "sourceQuestionNumber": 29,
+          "part": "Phần 3: Phần mềm độc hại",
+          "question": "Sâu chủ yếu lây lan bằng cách:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Giả dạng phần mềm hữu ích và không nhân bản"
+            },
+            {
+              "id": "B",
+              "text": "Tự sao chép qua mạng, khai thác lỗ hổng hệ thống"
+            },
+            {
+              "id": "C",
+              "text": "Chỉ lây qua đĩa mềm"
+            },
+            {
+              "id": "D",
+              "text": "Chờ người dùng chép tệp bằng tay"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Tự sao chép qua mạng, khai thác lỗ hổng hệ thống."
+        },
+        {
+          "id": "q496",
+          "sourceQuestionNumber": 30,
+          "part": "Phần 3: Phần mềm độc hại",
+          "question": "Một trong các phương thức lây lan thường gặp của sâu mạng là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Lây lan thông qua sao chép các file"
+            },
+            {
+              "id": "B",
+              "text": "Lây lan thông qua dịch vụ POP"
+            },
+            {
+              "id": "C",
+              "text": "Lây lan thông qua khả năng thực thi từ xa"
+            },
+            {
+              "id": "D",
+              "text": "Lây lan thông qua Microsoft Office"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Lây lan thông qua khả năng thực thi từ xa. Bẫy: POP là giao thức nhận thư; sâu phát tán email qua đường gửi (SMTP)."
+        },
+        {
+          "id": "q497",
+          "sourceQuestionNumber": 31,
+          "part": "Phần 3: Phần mềm độc hại",
+          "question": "Ngoài thực thi từ xa, sâu mạng còn lây lan qua:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Thư điện tử, đăng nhập từ xa, truy cập/sao chép tệp từ xa, lỗ hổng HĐH và dịch vụ mạng"
+            },
+            {
+              "id": "B",
+              "text": "Chỉ khi người dùng đồng ý cài đặt"
+            },
+            {
+              "id": "C",
+              "text": "Sóng âm từ loa máy tính"
+            },
+            {
+              "id": "D",
+              "text": "Chỉ qua giao thức nhận thư POP"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Thư điện tử, đăng nhập từ xa, truy cập/sao chép tệp từ xa, lỗ hổng HĐH và dịch vụ mạng."
+        },
+        {
+          "id": "q498",
+          "sourceQuestionNumber": 32,
+          "part": "Phần 3: Phần mềm độc hại",
+          "question": "Đâu không phải một phương pháp lây lan của Worms?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Lây lan qua thư điện tử"
+            },
+            {
+              "id": "B",
+              "text": "Lây lan thông qua khả năng thực thi từ xa"
+            },
+            {
+              "id": "C",
+              "text": "Lây lan thông qua khả năng log-in từ xa"
+            },
+            {
+              "id": "D",
+              "text": "Cần sự đồng ý từ người dùng để lây lan từ máy này sang máy khác"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Cần sự đồng ý từ người dùng để lây lan từ máy này sang máy khác. Đặc trưng của sâu là tự lây lan, không cần người dùng tương tác."
+        },
+        {
+          "id": "q499",
+          "sourceQuestionNumber": 33,
+          "part": "Phần 3: Phần mềm độc hại",
+          "question": "Phần mềm độc hại giả dạng chương trình hữu ích và không tự nhân bản là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Virus"
+            },
+            {
+              "id": "B",
+              "text": "Worm"
+            },
+            {
+              "id": "C",
+              "text": "Trojan (ngựa thành Troy)"
+            },
+            {
+              "id": "D",
+              "text": "Zombie"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Trojan (ngựa thành Troy)."
+        },
+        {
+          "id": "q500",
+          "sourceQuestionNumber": 34,
+          "part": "Phần 3: Phần mềm độc hại",
+          "question": "Ngựa trojan (Trojan horse) là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Đoạn mã chỉ chạy đúng một ngày định trước"
+            },
+            {
+              "id": "B",
+              "text": "Phần mềm diệt virus"
+            },
+            {
+              "id": "C",
+              "text": "Mã độc tự nhân bản qua mạng"
+            },
+            {
+              "id": "D",
+              "text": "Mã độc giả dạng phần mềm hữu ích để lừa người dùng cài đặt"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Mã độc giả dạng phần mềm hữu ích để lừa người dùng cài đặt."
+        },
+        {
+          "id": "q501",
+          "sourceQuestionNumber": 35,
+          "part": "Phần 3: Phần mềm độc hại",
+          "question": "Trojan horse thường được sử dụng để:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Thực thi gián tiếp các tác vụ mà tác giả không thể thực hiện trực tiếp do không có quyền truy nhập"
+            },
+            {
+              "id": "B",
+              "text": "Thực thi gián tiếp các tác vụ mà tác giả không thể thực hiện được do không thể truy nhập"
+            },
+            {
+              "id": "C",
+              "text": "Thực thi trực tiếp các tác vụ mà tác giả không thể thực hiện gián tiếp dù đã được cấp quyền"
+            },
+            {
+              "id": "D",
+              "text": "Thực thi trực tiếp các tác vụ"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Thực thi gián tiếp các tác vụ mà tác giả không thể thực hiện trực tiếp do không có quyền truy nhập. Chọn phương án có cụm \"do không có quyền truy nhập\"."
+        },
+        {
+          "id": "q502",
+          "sourceQuestionNumber": 36,
+          "part": "Phần 3: Phần mềm độc hại",
+          "question": "Trojan horse khác vi rút và sâu ở điểm nào?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Tự nhân bản nhanh hơn sâu"
+            },
+            {
+              "id": "B",
+              "text": "Không thể gây hại"
+            },
+            {
+              "id": "C",
+              "text": "Chỉ lây vào boot sector"
+            },
+            {
+              "id": "D",
+              "text": "Không tự nhân bản, phải lừa người dùng cài đặt hoặc chạy"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Không tự nhân bản, phải lừa người dùng cài đặt hoặc chạy."
+        },
+        {
+          "id": "q503",
+          "sourceQuestionNumber": 37,
+          "part": "Phần 3: Phần mềm độc hại",
+          "question": "Loại mã độc nào có thể được cài đặt song không gây tác hại cho đến khi một hoạt động nào đó được kích hoạt?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Sâu"
+            },
+            {
+              "id": "B",
+              "text": "Ngựa trojan"
+            },
+            {
+              "id": "C",
+              "text": "Logic bomb"
+            },
+            {
+              "id": "D",
+              "text": "Stealth virus"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Logic bomb. Trang trắc nghiệm chấm B (Ngựa trojan); theo lý thuyết là C. Nên hỏi thầy cô."
+        },
+        {
+          "id": "q504",
+          "sourceQuestionNumber": 38,
+          "part": "Phần 3: Phần mềm độc hại",
+          "question": "Bom logic thường được kích hoạt bởi:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Chỉ khi máy tính tắt nguồn"
+            },
+            {
+              "id": "B",
+              "text": "Phần mềm diệt virus cập nhật xong"
+            },
+            {
+              "id": "C",
+              "text": "Một điều kiện định trước (ngày giờ, thao tác, một tệp bị xóa)"
+            },
+            {
+              "id": "D",
+              "text": "Việc tự sao chép sang máy khác"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Một điều kiện định trước (ngày giờ, thao tác, một tệp bị xóa)."
+        },
+        {
+          "id": "q505",
+          "sourceQuestionNumber": 39,
+          "part": "Phần 3: Phần mềm độc hại",
+          "question": "Stealth virus là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Sâu lây qua email"
+            },
+            {
+              "id": "B",
+              "text": "Vi rút chỉ lây vào tệp văn bản"
+            },
+            {
+              "id": "C",
+              "text": "Vi rút có khả năng ẩn mình để tránh bị phần mềm diệt virus phát hiện"
+            },
+            {
+              "id": "D",
+              "text": "Vi rút không bao giờ gây hại"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Vi rút có khả năng ẩn mình để tránh bị phần mềm diệt virus phát hiện."
+        },
+        {
+          "id": "q506",
+          "sourceQuestionNumber": 40,
+          "part": "Phần 3: Phần mềm độc hại",
+          "question": "Các dạng malware có khả năng tự nhân bản gồm:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Virus, zombie, spyware"
+            },
+            {
+              "id": "B",
+              "text": "Virus, trojan, zombie"
+            },
+            {
+              "id": "C",
+              "text": "Virus, worm, trojan"
+            },
+            {
+              "id": "D",
+              "text": "Virus, worm, zombie"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Virus, worm, zombie. Mẹo loại trừ: bỏ phương án có trojan hoặc spyware."
+        },
+        {
+          "id": "q507",
+          "sourceQuestionNumber": 41,
+          "part": "Phần 3: Phần mềm độc hại",
+          "question": "Các dạng malware không có khả năng tự nhân bản gồm:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Logic bomb, Trojan horse, Back door, Spyware, Adware"
+            },
+            {
+              "id": "B",
+              "text": "Virus, Worm, Zombie"
+            },
+            {
+              "id": "C",
+              "text": "Virus, Trojan, Worm"
+            },
+            {
+              "id": "D",
+              "text": "Worm, Zombie, Spyware"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Logic bomb, Trojan horse, Back door, Spyware, Adware."
+        },
+        {
+          "id": "q508",
+          "sourceQuestionNumber": 42,
+          "part": "Phần 3: Phần mềm độc hại",
+          "question": "Các zombie thường được tin tặc sử dụng để:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Đánh cắp dữ liệu từ máy chủ CSDL"
+            },
+            {
+              "id": "B",
+              "text": "Thực hiện tấn công DoS"
+            },
+            {
+              "id": "C",
+              "text": "Thực hiện tấn công tràn bộ đệm"
+            },
+            {
+              "id": "D",
+              "text": "Thực hiện tấn công DDoS"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Thực hiện tấn công DDoS. Zombie là nhiều máy cùng tấn công nên chọn DDoS (phân tán)."
+        },
+        {
+          "id": "q509",
+          "sourceQuestionNumber": 43,
+          "part": "Phần 3: Phần mềm độc hại",
+          "question": "Zombie là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Máy chủ cấp chứng chỉ số"
+            },
+            {
+              "id": "B",
+              "text": "Máy bị nhiễm mã độc và bị điều khiển từ xa mà chủ máy không biết"
+            },
+            {
+              "id": "C",
+              "text": "Máy đã hỏng phần cứng"
+            },
+            {
+              "id": "D",
+              "text": "Máy dùng để sao lưu dữ liệu"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Máy bị nhiễm mã độc và bị điều khiển từ xa mà chủ máy không biết."
+        },
+        {
+          "id": "q510",
+          "sourceQuestionNumber": 44,
+          "part": "Phần 3: Phần mềm độc hại",
+          "question": "Mạng gồm nhiều máy zombie được gọi là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Intranet"
+            },
+            {
+              "id": "B",
+              "text": "Honeypot"
+            },
+            {
+              "id": "C",
+              "text": "VPN"
+            },
+            {
+              "id": "D",
+              "text": "Botnet"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Botnet."
+        },
+        {
+          "id": "q511",
+          "sourceQuestionNumber": 45,
+          "part": "Phần 3: Phần mềm độc hại",
+          "question": "Một trong các biện pháp hiệu quả để phòng chống Macro virus là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Cấm tự động thực hiện macro trong Microsoft Exchange"
+            },
+            {
+              "id": "B",
+              "text": "Sử dụng tường lửa"
+            },
+            {
+              "id": "C",
+              "text": "Cấm tự động thực hiện macro trong Microsoft Office"
+            },
+            {
+              "id": "D",
+              "text": "Sử dụng IPS/IDS"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Cấm tự động thực hiện macro trong Microsoft Office."
+        },
+        {
+          "id": "q512",
+          "sourceQuestionNumber": 46,
+          "part": "Phần 3: Phần mềm độc hại",
+          "question": "Macro virus thường lây vào loại tệp nào?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Tệp ảnh JPG"
+            },
+            {
+              "id": "B",
+              "text": "Tệp âm thanh MP3"
+            },
+            {
+              "id": "C",
+              "text": "Tệp BIOS"
+            },
+            {
+              "id": "D",
+              "text": "Tài liệu Microsoft Office (Word, Excel, PowerPoint)"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Tài liệu Microsoft Office (Word, Excel, PowerPoint)."
+        },
+        {
+          "id": "q513",
+          "sourceQuestionNumber": 47,
+          "part": "Phần 3: Phần mềm độc hại",
+          "question": "Ngoài cấm tự động chạy macro, biện pháp nào giúp phòng chống Macro virus?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Diệt virus cập nhật, không mở tệp lạ, chỉ chạy macro đã ký số, Protected View, vá lỗi, sao lưu"
+            },
+            {
+              "id": "B",
+              "text": "Đổi đuôi tệp thành .txt sau khi đã mở"
+            },
+            {
+              "id": "C",
+              "text": "Tắt tường lửa để quét nhanh hơn"
+            },
+            {
+              "id": "D",
+              "text": "Mở mọi tệp đính kèm để kiểm tra"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Diệt virus cập nhật, không mở tệp lạ, chỉ chạy macro đã ký số, Protected View, vá lỗi, sao lưu."
+        },
+        {
+          "id": "q514",
+          "sourceQuestionNumber": 48,
+          "part": "Phần 4: Tấn công DoS / DDoS",
+          "question": "Tấn công DoS có mấy dạng?",
+          "options": [
+            {
+              "id": "A",
+              "text": "3 dạng: virus, sâu, trojan"
+            },
+            {
+              "id": "B",
+              "text": "4 dạng: sửa đổi, giả mạo, ngắt quãng, chặn bắt"
+            },
+            {
+              "id": "C",
+              "text": "2 dạng: chủ động và nghe lén"
+            },
+            {
+              "id": "D",
+              "text": "2 dạng: tấn công logic và tấn công gây ngập lụt (flooding)"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: 2 dạng: tấn công logic và tấn công gây ngập lụt (flooding)."
+        },
+        {
+          "id": "q515",
+          "sourceQuestionNumber": 49,
+          "part": "Phần 4: Tấn công DoS / DDoS",
+          "question": "Tấn công DoS chủ yếu phá vỡ thuộc tính an toàn nào?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Tính chống chối bỏ"
+            },
+            {
+              "id": "B",
+              "text": "Tính sẵn sàng"
+            },
+            {
+              "id": "C",
+              "text": "Tính toàn vẹn"
+            },
+            {
+              "id": "D",
+              "text": "Tính bí mật"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Tính sẵn sàng."
+        },
+        {
+          "id": "q516",
+          "sourceQuestionNumber": 50,
+          "part": "Phần 4: Tấn công DoS / DDoS",
+          "question": "Tấn công DoS phân tán từ nhiều máy cùng lúc được gọi là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Spoofing"
+            },
+            {
+              "id": "B",
+              "text": "Phishing"
+            },
+            {
+              "id": "C",
+              "text": "DDoS"
+            },
+            {
+              "id": "D",
+              "text": "Sniffing"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: DDoS."
+        },
+        {
+          "id": "q517",
+          "sourceQuestionNumber": 51,
+          "part": "Phần 4: Tấn công DoS / DDoS",
+          "question": "Việc gửi lượng lớn yêu cầu gây cạn kiệt tài nguyên hệ thống hoặc băng thông là loại tấn công nào?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Flooding attacks"
+            },
+            {
+              "id": "B",
+              "text": "Logic attacks"
+            },
+            {
+              "id": "C",
+              "text": "SYN cache"
+            },
+            {
+              "id": "D",
+              "text": "Sniffing"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Flooding attacks."
+        },
+        {
+          "id": "q518",
+          "sourceQuestionNumber": 52,
+          "part": "Phần 4: Tấn công DoS / DDoS",
+          "question": "Logic attacks trong DoS là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Gửi thật nhiều yêu cầu hợp lệ để hết băng thông"
+            },
+            {
+              "id": "B",
+              "text": "Khai thác lỗi phần mềm làm hệ thống bị treo hoặc giảm hiệu năng"
+            },
+            {
+              "id": "C",
+              "text": "Lừa người dùng qua email"
+            },
+            {
+              "id": "D",
+              "text": "Nghe lén gói tin"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Khai thác lỗi phần mềm làm hệ thống bị treo hoặc giảm hiệu năng."
+        },
+        {
+          "id": "q519",
+          "sourceQuestionNumber": 53,
+          "part": "Phần 4: Tấn công DoS / DDoS",
+          "question": "Các kỹ thuật DoS thuộc dạng Logic attacks là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Phishing, Pharming, Spoofing"
+            },
+            {
+              "id": "B",
+              "text": "SYN flood, Smurf, UDP flood"
+            },
+            {
+              "id": "C",
+              "text": "Ping of Death, Teardrop, Land attack"
+            },
+            {
+              "id": "D",
+              "text": "Smurf, ICMP flood, SYN flood"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Ping of Death, Teardrop, Land attack."
+        },
+        {
+          "id": "q520",
+          "sourceQuestionNumber": 54,
+          "part": "Phần 4: Tấn công DoS / DDoS",
+          "question": "Các kỹ thuật DoS thuộc dạng Flooding attacks là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Ping of Death, Teardrop, Land attack"
+            },
+            {
+              "id": "B",
+              "text": "SYN flood, Smurf, UDP flood, ICMP (Ping) flood"
+            },
+            {
+              "id": "C",
+              "text": "Sniffing, Phishing, Pharming"
+            },
+            {
+              "id": "D",
+              "text": "Trojan, Logic bomb, Back door"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: SYN flood, Smurf, UDP flood, ICMP (Ping) flood. Ping of Death gửi gói quá cỡ (logic); Ping flood và Smurf gửi thật nhiều gói (flooding)."
+        },
+        {
+          "id": "q521",
+          "sourceQuestionNumber": 55,
+          "part": "Phần 4: Tấn công DoS / DDoS",
+          "question": "Tấn công Ping of Death thực hiện bằng cách:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Gửi hàng loạt gói SYN mà không trả ACK"
+            },
+            {
+              "id": "B",
+              "text": "Gửi ICMP đến địa chỉ broadcast với nguồn giả"
+            },
+            {
+              "id": "C",
+              "text": "Gửi email giả mạo hàng loạt"
+            },
+            {
+              "id": "D",
+              "text": "Gửi gói ICMP phân mảnh, khi ghép lại vượt 65.535 byte làm đích lỗi hoặc treo"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Gửi gói ICMP phân mảnh, khi ghép lại vượt 65.535 byte làm đích lỗi hoặc treo."
+        },
+        {
+          "id": "q522",
+          "sourceQuestionNumber": 56,
+          "part": "Phần 4: Tấn công DoS / DDoS",
+          "question": "Ping of Death thuộc dạng DoS nào?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Tấn công nghe lén"
+            },
+            {
+              "id": "B",
+              "text": "Tấn công gây ngập lụt"
+            },
+            {
+              "id": "C",
+              "text": "Kỹ thuật xã hội"
+            },
+            {
+              "id": "D",
+              "text": "Tấn công logic"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Tấn công logic."
+        },
+        {
+          "id": "q523",
+          "sourceQuestionNumber": 57,
+          "part": "Phần 4: Tấn công DoS / DDoS",
+          "question": "Tấn công Smurf thực hiện bằng cách:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Đoán mật khẩu quản trị"
+            },
+            {
+              "id": "B",
+              "text": "Gửi ICMP Echo Request giả nguồn là nạn nhân đến địa chỉ broadcast"
+            },
+            {
+              "id": "C",
+              "text": "Gửi một gói ICMP quá cỡ đến nạn nhân"
+            },
+            {
+              "id": "D",
+              "text": "Sửa file hosts của nạn nhân"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Gửi ICMP Echo Request giả nguồn là nạn nhân đến địa chỉ broadcast."
+        },
+        {
+          "id": "q524",
+          "sourceQuestionNumber": 58,
+          "part": "Phần 4: Tấn công DoS / DDoS",
+          "question": "Smurf thuộc dạng DoS nào?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Tấn công logic"
+            },
+            {
+              "id": "B",
+              "text": "Tấn công vét cạn"
+            },
+            {
+              "id": "C",
+              "text": "Tấn công kỹ thuật xã hội"
+            },
+            {
+              "id": "D",
+              "text": "Tấn công gây ngập lụt (phản xạ và khuếch đại)"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Tấn công gây ngập lụt (phản xạ và khuếch đại)."
+        },
+        {
+          "id": "q525",
+          "sourceQuestionNumber": 59,
+          "part": "Phần 4: Tấn công DoS / DDoS",
+          "question": "Tấn công SYN flood khai thác điểm yếu nào?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Cơ chế phân giải tên của DNS"
+            },
+            {
+              "id": "B",
+              "text": "Quá trình bắt tay 3 bước của TCP"
+            },
+            {
+              "id": "C",
+              "text": "Mật khẩu yếu của người dùng"
+            },
+            {
+              "id": "D",
+              "text": "Cơ chế chạy macro của Office"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Quá trình bắt tay 3 bước của TCP."
+        },
+        {
+          "id": "q526",
+          "sourceQuestionNumber": 60,
+          "part": "Phần 4: Tấn công DoS / DDoS",
+          "question": "Đâu không phải là cách phòng chống SYN flood?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Sử dụng kỹ thuật lọc"
+            },
+            {
+              "id": "B",
+              "text": "Giảm thời gian chờ"
+            },
+            {
+              "id": "C",
+              "text": "Sử dụng Firewall và proxy"
+            },
+            {
+              "id": "D",
+              "text": "Sử dụng mật khẩu mạnh"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Sử dụng mật khẩu mạnh. SYN flood đánh vào bước bắt tay TCP, trước khi đăng nhập."
+        },
+        {
+          "id": "q527",
+          "sourceQuestionNumber": 61,
+          "part": "Phần 4: Tấn công DoS / DDoS",
+          "question": "Các cách phòng chống SYN flood gồm:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Lọc gói, giảm thời gian chờ, tăng hàng đợi, SYN cache/cookies, tường lửa và proxy"
+            },
+            {
+              "id": "B",
+              "text": "Đổi mật khẩu định kỳ, dùng sinh trắc học"
+            },
+            {
+              "id": "C",
+              "text": "Tắt giao thức TCP trên máy chủ web"
+            },
+            {
+              "id": "D",
+              "text": "Cài phần mềm soạn thảo mới"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Lọc gói, giảm thời gian chờ, tăng hàng đợi, SYN cache/cookies, tường lửa và proxy."
+        },
+        {
+          "id": "q528",
+          "sourceQuestionNumber": 62,
+          "part": "Phần 4: Tấn công DoS / DDoS",
+          "question": "Đâu là một biện pháp phòng chống SYN Floods?",
+          "options": [
+            {
+              "id": "A",
+              "text": "SYN Firewalls"
+            },
+            {
+              "id": "B",
+              "text": "SYN IDS"
+            },
+            {
+              "id": "C",
+              "text": "SYN Proxy"
+            },
+            {
+              "id": "D",
+              "text": "SYN Cache"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: SYN Cache. Giáo trình thường nêu SYN Cache, SYN Cookies. Thực tế SYN Proxy cũng chống được."
+        },
+        {
+          "id": "q529",
+          "sourceQuestionNumber": 63,
+          "part": "Phần 4: Tấn công DoS / DDoS",
+          "question": "SYN cache là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Một kiểu tấn công DoS"
+            },
+            {
+              "id": "B",
+              "text": "Kỹ thuật phòng chống tấn công SYN flood"
+            },
+            {
+              "id": "C",
+              "text": "Phần mềm nghe lén"
+            },
+            {
+              "id": "D",
+              "text": "Một loại mã độc"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Kỹ thuật phòng chống tấn công SYN flood."
+        },
+        {
+          "id": "q530",
+          "sourceQuestionNumber": 64,
+          "part": "Phần 4: Tấn công DoS / DDoS",
+          "question": "SYN Cache hoạt động thế nào?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Lưu mật khẩu người dùng vào bộ nhớ đệm"
+            },
+            {
+              "id": "B",
+              "text": "Chặn toàn bộ gói SYN"
+            },
+            {
+              "id": "C",
+              "text": "Cấp đủ tài nguyên ngay khi nhận SYN đầu tiên"
+            },
+            {
+              "id": "D",
+              "text": "Chỉ lưu một phần thông tin kết nối chưa hoàn tất, cấp đủ tài nguyên khi bắt tay xong"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Chỉ lưu một phần thông tin kết nối chưa hoàn tất, cấp đủ tài nguyên khi bắt tay xong."
+        },
+        {
+          "id": "q531",
+          "sourceQuestionNumber": 65,
+          "part": "Phần 4: Tấn công DoS / DDoS",
+          "question": "SYN Cookies hoạt động thế nào?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Đóng cổng ngay sau gói SYN"
+            },
+            {
+              "id": "B",
+              "text": "Gửi mật khẩu kèm gói SYN"
+            },
+            {
+              "id": "C",
+              "text": "Mã hóa thông tin kết nối vào số thứ tự gói SYN-ACK, chỉ cấp bộ nhớ khi nhận ACK"
+            },
+            {
+              "id": "D",
+              "text": "Lưu cookie trên trình duyệt người dùng"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Mã hóa thông tin kết nối vào số thứ tự gói SYN-ACK, chỉ cấp bộ nhớ khi nhận ACK."
+        },
+        {
+          "id": "q532",
+          "sourceQuestionNumber": 66,
+          "part": "Phần 4: Tấn công DoS / DDoS",
+          "question": "Sniffing là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Giả mạo trang web"
+            },
+            {
+              "id": "B",
+              "text": "Nghe lén, chặn bắt gói tin trên mạng"
+            },
+            {
+              "id": "C",
+              "text": "Làm ngập đường truyền"
+            },
+            {
+              "id": "D",
+              "text": "Đoán mật khẩu"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Nghe lén, chặn bắt gói tin trên mạng."
+        },
+        {
+          "id": "q533",
+          "sourceQuestionNumber": 67,
+          "part": "Phần 4: Tấn công DoS / DDoS",
+          "question": "Tấn công DoS là dạng tấn công có khả năng:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Gây hư hỏng phần cứng máy chủ"
+            },
+            {
+              "id": "B",
+              "text": "Cản trở người dùng hợp pháp truy nhập các tài nguyên hệ thống"
+            },
+            {
+              "id": "C",
+              "text": "Đánh cắp dữ liệu trong hệ thống"
+            },
+            {
+              "id": "D",
+              "text": "Cản trở người dùng hợp pháp truy nhập các file dữ liệu của hệ thống"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Cản trở người dùng hợp pháp truy nhập các tài nguyên hệ thống. Chọn \"tài nguyên hệ thống\" vì rộng hơn \"file dữ liệu\"."
+        },
+        {
+          "id": "q534",
+          "sourceQuestionNumber": 68,
+          "part": "Phần 5: Kỹ thuật xã hội",
+          "question": "Phishing là một dạng của loại tấn công sử dụng:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Kỹ thuật chèn mã"
+            },
+            {
+              "id": "B",
+              "text": "Kỹ thuật giả mạo địa chỉ IP"
+            },
+            {
+              "id": "C",
+              "text": "Kỹ thuật gây tràn bộ đệm"
+            },
+            {
+              "id": "D",
+              "text": "Kỹ thuật xã hội"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Kỹ thuật xã hội."
+        },
+        {
+          "id": "q535",
+          "sourceQuestionNumber": 69,
+          "part": "Phần 5: Kỹ thuật xã hội",
+          "question": "Kỹ thuật xã hội (Social engineering) là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Khai thác lỗi tràn bộ đệm"
+            },
+            {
+              "id": "B",
+              "text": "Lừa gạt, tác động tâm lý để người dùng tự tiết lộ thông tin hoặc làm theo ý kẻ tấn công"
+            },
+            {
+              "id": "C",
+              "text": "Làm ngập băng thông"
+            },
+            {
+              "id": "D",
+              "text": "Vét cạn mật khẩu bằng máy tính"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Lừa gạt, tác động tâm lý để người dùng tự tiết lộ thông tin hoặc làm theo ý kẻ tấn công."
+        },
+        {
+          "id": "q536",
+          "sourceQuestionNumber": 70,
+          "part": "Phần 5: Kỹ thuật xã hội",
+          "question": "Phishing thường được thực hiện bằng cách:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Gửi gói ICMP quá cỡ"
+            },
+            {
+              "id": "B",
+              "text": "Gửi email hoặc dựng web giả tổ chức uy tín để đánh cắp thông tin"
+            },
+            {
+              "id": "C",
+              "text": "Gửi gói SYN liên tục"
+            },
+            {
+              "id": "D",
+              "text": "Cài thiết bị nghe lén lên cáp mạng"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Gửi email hoặc dựng web giả tổ chức uy tín để đánh cắp thông tin."
+        },
+        {
+          "id": "q537",
+          "sourceQuestionNumber": 71,
+          "part": "Phần 5: Kỹ thuật xã hội",
+          "question": "Pharming là kiểu tấn công vào:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Máy chủ web"
+            },
+            {
+              "id": "B",
+              "text": "Máy chủ cơ sở dữ liệu của trang web"
+            },
+            {
+              "id": "C",
+              "text": "Máy chủ và máy khách web"
+            },
+            {
+              "id": "D",
+              "text": "Máy khách/trình duyệt web"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Máy khách/trình duyệt web."
+        },
+        {
+          "id": "q538",
+          "sourceQuestionNumber": 72,
+          "part": "Phần 5: Kỹ thuật xã hội",
+          "question": "Pharming thực hiện bằng cách:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Chuyển hướng sang trang giả dù gõ đúng địa chỉ (sửa file hosts hoặc đầu độc DNS)"
+            },
+            {
+              "id": "B",
+              "text": "Chèn macro vào tài liệu Word"
+            },
+            {
+              "id": "C",
+              "text": "Gọi điện hỏi mật khẩu"
+            },
+            {
+              "id": "D",
+              "text": "Gửi tin nhắn chứa link để người dùng bấm vào"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Chuyển hướng sang trang giả dù gõ đúng địa chỉ (sửa file hosts hoặc đầu độc DNS). Phishing dụ bấm link giả; Pharming thì gõ đúng địa chỉ vẫn bị dẫn sang trang giả."
+        },
+        {
+          "id": "q539",
+          "sourceQuestionNumber": 73,
+          "part": "Phần 6: Phát hiện tấn công, xâm nhập",
+          "question": "Phát hiện xâm nhập dựa trên bất thường có tiềm năng phát hiện tấn công mới là do:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Không yêu cầu biết trước thông tin về chúng"
+            },
+            {
+              "id": "B",
+              "text": "Đã có chữ ký của các tấn công mới"
+            },
+            {
+              "id": "C",
+              "text": "Các tấn công mới thường dễ nhận biết"
+            },
+            {
+              "id": "D",
+              "text": "Không yêu cầu xây dựng cơ sở dữ liệu các chữ ký"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Không yêu cầu biết trước thông tin về chúng."
+        },
+        {
+          "id": "q540",
+          "sourceQuestionNumber": 74,
+          "part": "Phần 6: Phát hiện tấn công, xâm nhập",
+          "question": "Phát hiện xâm nhập dựa trên chữ ký hoạt động bằng cách:",
+          "options": [
+            {
+              "id": "A",
+              "text": "So khớp dữ liệu giám sát với mẫu tấn công đã biết"
+            },
+            {
+              "id": "B",
+              "text": "So hành vi hiện tại với hồ sơ hành vi bình thường"
+            },
+            {
+              "id": "C",
+              "text": "Chặn toàn bộ lưu lượng lạ"
+            },
+            {
+              "id": "D",
+              "text": "Kiểm tra chữ ký số của người dùng"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: So khớp dữ liệu giám sát với mẫu tấn công đã biết. \"Chữ ký\" là mẫu nhận dạng tấn công, không phải chữ ký số."
+        },
+        {
+          "id": "q541",
+          "sourceQuestionNumber": 75,
+          "part": "Phần 6: Phát hiện tấn công, xâm nhập",
+          "question": "Nhược điểm chính của phát hiện dựa trên chữ ký là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Không phát hiện được tấn công đã biết"
+            },
+            {
+              "id": "B",
+              "text": "Không cần cập nhật"
+            },
+            {
+              "id": "C",
+              "text": "Tỷ lệ cảnh báo sai rất cao"
+            },
+            {
+              "id": "D",
+              "text": "Không phát hiện được tấn công mới chưa có chữ ký"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Không phát hiện được tấn công mới chưa có chữ ký."
+        },
+        {
+          "id": "q542",
+          "sourceQuestionNumber": 76,
+          "part": "Phần 6: Phát hiện tấn công, xâm nhập",
+          "question": "Nhược điểm chính của phát hiện dựa trên bất thường là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Tỷ lệ cảnh báo sai cao"
+            },
+            {
+              "id": "B",
+              "text": "Phụ thuộc hoàn toàn vào cơ sở dữ liệu chữ ký"
+            },
+            {
+              "id": "C",
+              "text": "Không cần hồ sơ hành vi bình thường"
+            },
+            {
+              "id": "D",
+              "text": "Không phát hiện được tấn công mới"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Tỷ lệ cảnh báo sai cao."
+        },
+        {
+          "id": "q543",
+          "sourceQuestionNumber": 77,
+          "part": "Phần 7: Mã hóa và mã hóa đối xứng",
+          "question": "Các phương pháp mã hóa cơ bản gồm:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Lọc gói, proxy, NAT, VPN"
+            },
+            {
+              "id": "B",
+              "text": "Thay thế, đổi chỗ (hoán vị), XOR (Vernam), mã hóa hỗn hợp"
+            },
+            {
+              "id": "C",
+              "text": "Nén, sao lưu, phân mảnh, đồng bộ"
+            },
+            {
+              "id": "D",
+              "text": "Băm, quét virus, ghi nhật ký, kiểm toán"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Thay thế, đổi chỗ (hoán vị), XOR (Vernam), mã hóa hỗn hợp. Thay thế: Caesar, Vigenère, Playfair. Hoán vị: Rail fence. Vernam với khóa ngẫu nhiên dài bằng bản rõ, dùng một lần = One-time pad. Hỗn hợp: DES, AES."
+        },
+        {
+          "id": "q544",
+          "sourceQuestionNumber": 78,
+          "part": "Phần 7: Mã hóa và mã hóa đối xứng",
+          "question": "Phân loại mã hóa theo khóa gồm:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Thay thế và hoán vị"
+            },
+            {
+              "id": "B",
+              "text": "Một chiều và hai chiều"
+            },
+            {
+              "id": "C",
+              "text": "Khóa đối xứng và khóa bất đối xứng"
+            },
+            {
+              "id": "D",
+              "text": "Mã khối và mã dòng"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Khóa đối xứng và khóa bất đối xứng."
+        },
+        {
+          "id": "q545",
+          "sourceQuestionNumber": 79,
+          "part": "Phần 7: Mã hóa và mã hóa đối xứng",
+          "question": "Phân loại mã hóa theo cách xử lý dữ liệu gồm:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Mã hóa khối và mã hóa dòng"
+            },
+            {
+              "id": "B",
+              "text": "Băm có khóa và băm không khóa"
+            },
+            {
+              "id": "C",
+              "text": "Khóa bí mật và khóa công khai"
+            },
+            {
+              "id": "D",
+              "text": "Mã hóa mềm và mã hóa cứng"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Mã hóa khối và mã hóa dòng."
+        },
+        {
+          "id": "q546",
+          "sourceQuestionNumber": 80,
+          "part": "Phần 7: Mã hóa và mã hóa đối xứng",
+          "question": "Một trong các điểm yếu của hệ mã hóa khóa đối xứng là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Chi phí tính toán lớn"
+            },
+            {
+              "id": "B",
+              "text": "Khó khăn trong quản lý và phân phối khóa"
+            },
+            {
+              "id": "C",
+              "text": "Độ an toàn thấp"
+            },
+            {
+              "id": "D",
+              "text": "Khó khăn trong cài đặt và triển khai"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Khó khăn trong quản lý và phân phối khóa."
+        },
+        {
+          "id": "q547",
+          "sourceQuestionNumber": 81,
+          "part": "Phần 7: Mã hóa và mã hóa đối xứng",
+          "question": "Ưu điểm chính của mã hóa khóa đối xứng là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Tốc độ nhanh, chi phí tính toán thấp"
+            },
+            {
+              "id": "B",
+              "text": "Tạo được chữ ký số chống chối bỏ"
+            },
+            {
+              "id": "C",
+              "text": "Phân phối khóa rất dễ"
+            },
+            {
+              "id": "D",
+              "text": "Không cần giữ bí mật khóa"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Tốc độ nhanh, chi phí tính toán thấp."
+        },
+        {
+          "id": "q548",
+          "sourceQuestionNumber": 82,
+          "part": "Phần 7: Mã hóa và mã hóa đối xứng",
+          "question": "Các giải thuật mã hóa khóa đối xứng thông dụng gồm:",
+          "options": [
+            {
+              "id": "A",
+              "text": "DES, RSA, RC4"
+            },
+            {
+              "id": "B",
+              "text": "DES, AES, PGP"
+            },
+            {
+              "id": "C",
+              "text": "DES, 3-DES, RSA"
+            },
+            {
+              "id": "D",
+              "text": "DES, 3-DES, AES"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: DES, 3-DES, AES. Bỏ phương án có RSA (khóa công khai) hoặc PGP (phần mềm bảo mật email)."
+        },
+        {
+          "id": "q549",
+          "sourceQuestionNumber": 83,
+          "part": "Phần 7: Mã hóa và mã hóa đối xứng",
+          "question": "Ngoài DES, 3-DES, AES còn giải thuật đối xứng nào?",
+          "options": [
+            {
+              "id": "A",
+              "text": "MD5, SHA-1, SHA-256"
+            },
+            {
+              "id": "B",
+              "text": "RSA, ElGamal, ECC"
+            },
+            {
+              "id": "C",
+              "text": "DSA, Diffie-Hellman, RSA"
+            },
+            {
+              "id": "D",
+              "text": "RC4, RC5, Blowfish, IDEA"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: RC4, RC5, Blowfish, IDEA."
+        },
+        {
+          "id": "q550",
+          "sourceQuestionNumber": 84,
+          "part": "Phần 7: Mã hóa và mã hóa đối xứng",
+          "question": "Số khóa phụ cần tạo từ khóa chính trong DES là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "18"
+            },
+            {
+              "id": "B",
+              "text": "16"
+            },
+            {
+              "id": "C",
+              "text": "14"
+            },
+            {
+              "id": "D",
+              "text": "12"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: 16."
+        },
+        {
+          "id": "q551",
+          "sourceQuestionNumber": 85,
+          "part": "Phần 7: Mã hóa và mã hóa đối xứng",
+          "question": "Kích thước mỗi khóa phụ trong DES là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "56 bit"
+            },
+            {
+              "id": "B",
+              "text": "32 bit"
+            },
+            {
+              "id": "C",
+              "text": "64 bit"
+            },
+            {
+              "id": "D",
+              "text": "48 bit"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: 48 bit."
+        },
+        {
+          "id": "q552",
+          "sourceQuestionNumber": 86,
+          "part": "Phần 7: Mã hóa và mã hóa đối xứng",
+          "question": "Kích thước khóa thực tế được dùng trong DES là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "48 bit"
+            },
+            {
+              "id": "B",
+              "text": "128 bit"
+            },
+            {
+              "id": "C",
+              "text": "64 bit"
+            },
+            {
+              "id": "D",
+              "text": "56 bit"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: 56 bit. Khóa nhập vào 64 bit, 8 bit dùng kiểm tra chẵn lẻ."
+        },
+        {
+          "id": "q553",
+          "sourceQuestionNumber": 87,
+          "part": "Phần 7: Mã hóa và mã hóa đối xứng",
+          "question": "Kích thước khối dữ liệu DES xử lý là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "48 bit"
+            },
+            {
+              "id": "B",
+              "text": "56 bit"
+            },
+            {
+              "id": "C",
+              "text": "128 bit"
+            },
+            {
+              "id": "D",
+              "text": "64 bit"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: 64 bit."
+        },
+        {
+          "id": "q554",
+          "sourceQuestionNumber": 88,
+          "part": "Phần 7: Mã hóa và mã hóa đối xứng",
+          "question": "Số vòng lặp của AES với khóa 192 bit là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "10"
+            },
+            {
+              "id": "B",
+              "text": "12"
+            },
+            {
+              "id": "C",
+              "text": "16"
+            },
+            {
+              "id": "D",
+              "text": "14"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: 12."
+        },
+        {
+          "id": "q555",
+          "sourceQuestionNumber": 89,
+          "part": "Phần 7: Mã hóa và mã hóa đối xứng",
+          "question": "Số vòng của AES với khóa 128 bit và 256 bit lần lượt là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "10 và 14"
+            },
+            {
+              "id": "B",
+              "text": "12 và 16"
+            },
+            {
+              "id": "C",
+              "text": "10 và 12"
+            },
+            {
+              "id": "D",
+              "text": "14 và 16"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: 10 và 14. Khóa 128/192/256 bit ứng với 10/12/14 vòng."
+        },
+        {
+          "id": "q556",
+          "sourceQuestionNumber": 90,
+          "part": "Phần 7: Mã hóa và mã hóa đối xứng",
+          "question": "Kích thước khối dữ liệu của AES là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "192 bit"
+            },
+            {
+              "id": "B",
+              "text": "64 bit"
+            },
+            {
+              "id": "C",
+              "text": "128 bit"
+            },
+            {
+              "id": "D",
+              "text": "256 bit"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: 128 bit."
+        },
+        {
+          "id": "q557",
+          "sourceQuestionNumber": 91,
+          "part": "Phần 7: Mã hóa và mã hóa đối xứng",
+          "question": "Một vòng lặp AES gồm các bước:",
+          "options": [
+            {
+              "id": "A",
+              "text": "SubBytes, ShiftRows, MixColumns, AddRoundKey"
+            },
+            {
+              "id": "B",
+              "text": "PC-1, PC-2, IP, FP"
+            },
+            {
+              "id": "C",
+              "text": "Expansion, S-box, P-box, Swap"
+            },
+            {
+              "id": "D",
+              "text": "SubBytes, MixRows, ShiftColumns, Hash"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: SubBytes, ShiftRows, MixColumns, AddRoundKey. Vòng cuối bỏ MixColumns."
+        },
+        {
+          "id": "q558",
+          "sourceQuestionNumber": 92,
+          "part": "Phần 7: Mã hóa và mã hóa đối xứng",
+          "question": "Bước MixColumns trong AES thực hiện:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Trộn hai cột kề nhau của ma trận state"
+            },
+            {
+              "id": "B",
+              "text": "Mỗi cột của ma trận state được nhân với một đa thức"
+            },
+            {
+              "id": "C",
+              "text": "Trộn các cột tương ứng của state với khóa"
+            },
+            {
+              "id": "D",
+              "text": "Trộn các dòng tương ứng của state với khóa"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Mỗi cột của ma trận state được nhân với một đa thức. Trộn với khóa là việc của AddRoundKey."
+        },
+        {
+          "id": "q559",
+          "sourceQuestionNumber": 93,
+          "part": "Phần 7: Mã hóa và mã hóa đối xứng",
+          "question": "Chức năng của SubBytes, ShiftRows, AddRoundKey lần lượt là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Dịch vòng các cột; thay byte; nhân đa thức"
+            },
+            {
+              "id": "B",
+              "text": "XOR với khóa; thay byte; hoán vị cột"
+            },
+            {
+              "id": "C",
+              "text": "Nhân đa thức; XOR với khóa; dịch vòng các dòng"
+            },
+            {
+              "id": "D",
+              "text": "Thay byte qua S-box; dịch vòng các dòng; XOR state với khóa vòng"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Thay byte qua S-box; dịch vòng các dòng; XOR state với khóa vòng."
+        },
+        {
+          "id": "q560",
+          "sourceQuestionNumber": 94,
+          "part": "Phần 8: Mã hóa khóa công khai và RSA",
+          "question": "Ngoài tốc độ chậm, hệ mã hóa khóa công khai còn điểm yếu nào?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Phải gửi khóa riêng cho người nhận"
+            },
+            {
+              "id": "B",
+              "text": "Không tạo được chữ ký số"
+            },
+            {
+              "id": "C",
+              "text": "Chỉ mã hóa được dữ liệu dạng ảnh"
+            },
+            {
+              "id": "D",
+              "text": "Tốn tài nguyên, khóa phải dài, không hợp dữ liệu lớn, dễ bị MITM nếu khóa công khai không được xác thực"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Tốn tài nguyên, khóa phải dài, không hợp dữ liệu lớn, dễ bị MITM nếu khóa công khai không được xác thực."
+        },
+        {
+          "id": "q561",
+          "sourceQuestionNumber": 95,
+          "part": "Phần 8: Mã hóa khóa công khai và RSA",
+          "question": "Ưu điểm chính của hệ khóa công khai so với khóa đối xứng là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Tốc độ nhanh hơn"
+            },
+            {
+              "id": "B",
+              "text": "Quản lý và phân phối khóa dễ hơn"
+            },
+            {
+              "id": "C",
+              "text": "Không cần máy tính để tính toán"
+            },
+            {
+              "id": "D",
+              "text": "Khóa ngắn hơn trong mọi trường hợp"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Quản lý và phân phối khóa dễ hơn."
+        },
+        {
+          "id": "q562",
+          "sourceQuestionNumber": 96,
+          "part": "Phần 8: Mã hóa khóa công khai và RSA",
+          "question": "Giải thuật mã hóa khóa công khai thông dụng là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "RC4, RC5, IDEA"
+            },
+            {
+              "id": "B",
+              "text": "DES, 3-DES, AES"
+            },
+            {
+              "id": "C",
+              "text": "MD5, SHA-1, Blowfish"
+            },
+            {
+              "id": "D",
+              "text": "RSA, ElGamal, ECC"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: RSA, ElGamal, ECC."
+        },
+        {
+          "id": "q563",
+          "sourceQuestionNumber": 97,
+          "part": "Phần 8: Mã hóa khóa công khai và RSA",
+          "question": "Nhóm liệt kê đúng công dụng của các thuật toán khóa công khai là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Diffie-Hellman: nén dữ liệu; DSA: chống virus"
+            },
+            {
+              "id": "B",
+              "text": "RSA: trao đổi khóa đối xứng duy nhất; DSA: mã hóa dữ liệu lớn"
+            },
+            {
+              "id": "C",
+              "text": "RSA: chỉ băm; Diffie-Hellman: ký số; DSA: mã khối"
+            },
+            {
+              "id": "D",
+              "text": "RSA: mã hóa và ký; Diffie-Hellman: trao đổi khóa; DSA: chỉ ký số"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: RSA: mã hóa và ký; Diffie-Hellman: trao đổi khóa; DSA: chỉ ký số. ElGamal: mã hóa và chữ ký số. ECC: khóa ngắn hơn RSA."
+        },
+        {
+          "id": "q564",
+          "sourceQuestionNumber": 98,
+          "part": "Phần 8: Mã hóa khóa công khai và RSA",
+          "question": "Muốn xem một tài liệu được mã hóa gửi cho bạn, bạn dùng khóa nào?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Khóa công khai của bạn"
+            },
+            {
+              "id": "B",
+              "text": "Khóa cá nhân của bạn"
+            },
+            {
+              "id": "C",
+              "text": "Khóa cá nhân của bên gửi"
+            },
+            {
+              "id": "D",
+              "text": "Khóa công khai của bên gửi"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Khóa cá nhân của bạn. Giữ bí mật: gửi dùng khóa công khai người nhận, nhận dùng khóa cá nhân người nhận. Ký số: gửi dùng khóa cá nhân người gửi, kiểm tra bằng khóa công khai người gửi."
+        },
+        {
+          "id": "q565",
+          "sourceQuestionNumber": 99,
+          "part": "Phần 8: Mã hóa khóa công khai và RSA",
+          "question": "Trong chữ ký số RSA, khóa dùng để tạo chữ ký là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Khóa riêng của người nhận"
+            },
+            {
+              "id": "B",
+              "text": "Khóa công khai của người nhận"
+            },
+            {
+              "id": "C",
+              "text": "Khóa công khai của người gửi"
+            },
+            {
+              "id": "D",
+              "text": "Khóa riêng của người gửi"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Khóa riêng của người gửi."
+        },
+        {
+          "id": "q566",
+          "sourceQuestionNumber": 100,
+          "part": "Phần 8: Mã hóa khóa công khai và RSA",
+          "question": "Khóa dùng để kiểm tra chữ ký số RSA là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Khóa riêng của người nhận"
+            },
+            {
+              "id": "B",
+              "text": "Khóa công khai của người gửi"
+            },
+            {
+              "id": "C",
+              "text": "Khóa công khai của người nhận"
+            },
+            {
+              "id": "D",
+              "text": "Khóa riêng của người gửi"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Khóa công khai của người gửi. Ký bằng riêng, kiểm tra bằng công khai, đều của người gửi."
+        },
+        {
+          "id": "q567",
+          "sourceQuestionNumber": 101,
+          "part": "Phần 8: Mã hóa khóa công khai và RSA",
+          "question": "Trong RSA, quan hệ giữa khóa công khai e và Φ(n) là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Φ(n) là modulo của e"
+            },
+            {
+              "id": "B",
+              "text": "e và Φ(n) không có quan hệ với nhau"
+            },
+            {
+              "id": "C",
+              "text": "e và Φ(n) là 2 số nguyên tố cùng nhau"
+            },
+            {
+              "id": "D",
+              "text": "Φ(n) là modulo nghịch đảo của e"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: e và Φ(n) là 2 số nguyên tố cùng nhau. Bẫy ở D: nghịch đảo của e là d, không phải Φ(n)."
+        },
+        {
+          "id": "q568",
+          "sourceQuestionNumber": 102,
+          "part": "Phần 8: Mã hóa khóa công khai và RSA",
+          "question": "Quan hệ giữa khóa riêng d và khóa công khai e là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "d và e luôn bằng nhau"
+            },
+            {
+              "id": "B",
+              "text": "d = e + Φ(n)"
+            },
+            {
+              "id": "C",
+              "text": "d × e = n"
+            },
+            {
+              "id": "D",
+              "text": "d là nghịch đảo modulo của e theo Φ(n): (d × e) mod Φ(n) = 1"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: d là nghịch đảo modulo của e theo Φ(n): (d × e) mod Φ(n) = 1."
+        },
+        {
+          "id": "q569",
+          "sourceQuestionNumber": 103,
+          "part": "Phần 8: Mã hóa khóa công khai và RSA",
+          "question": "Một trong các điểm yếu của các hệ mã hóa khóa công khai là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Khó cài đặt trên thực tế"
+            },
+            {
+              "id": "B",
+              "text": "Khó khăn trong quản lý và phân phối khóa"
+            },
+            {
+              "id": "C",
+              "text": "Tốc độ chậm"
+            },
+            {
+              "id": "D",
+              "text": "Độ an toàn thấp"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Tốc độ chậm."
+        },
+        {
+          "id": "q570",
+          "sourceQuestionNumber": 104,
+          "part": "Phần 8: Mã hóa khóa công khai và RSA",
+          "question": "Khi sinh cặp khóa RSA, p và q nên được chọn với kích thước:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Bằng đúng độ dài của n"
+            },
+            {
+              "id": "B",
+              "text": "p càng lớn càng tốt, q tùy ý"
+            },
+            {
+              "id": "C",
+              "text": "Không có yêu cầu về kích thước"
+            },
+            {
+              "id": "D",
+              "text": "Bằng khoảng một nửa độ dài của modulo n"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Bằng khoảng một nửa độ dài của modulo n. Một nửa về số bit, không phải một nửa giá trị."
+        },
+        {
+          "id": "q571",
+          "sourceQuestionNumber": 105,
+          "part": "Phần 9: Hàm băm",
+          "question": "Thuật giải MD5 cho giá trị băm có độ dài:",
+          "options": [
+            {
+              "id": "A",
+              "text": "156 bit"
+            },
+            {
+              "id": "B",
+              "text": "256 bit"
+            },
+            {
+              "id": "C",
+              "text": "128 bit"
+            },
+            {
+              "id": "D",
+              "text": "512 bit"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: 128 bit. 512 bit là kích thước khối đầu vào."
+        },
+        {
+          "id": "q572",
+          "sourceQuestionNumber": 106,
+          "part": "Phần 9: Hàm băm",
+          "question": "Chuỗi checksum dùng để:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Phân phối khóa công khai"
+            },
+            {
+              "id": "B",
+              "text": "Mã hóa để giữ bí mật dữ liệu"
+            },
+            {
+              "id": "C",
+              "text": "Nén dữ liệu"
+            },
+            {
+              "id": "D",
+              "text": "Kiểm tra tính toàn vẹn (dữ liệu có bị thay đổi, lỗi khi truyền không)"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Kiểm tra tính toàn vẹn (dữ liệu có bị thay đổi, lỗi khi truyền không)."
+        },
+        {
+          "id": "q573",
+          "sourceQuestionNumber": 107,
+          "part": "Phần 9: Hàm băm",
+          "question": "Một trong các ứng dụng phổ biến của hàm băm là để tạo chuỗi:",
+          "options": [
+            {
+              "id": "A",
+              "text": "CheckError"
+            },
+            {
+              "id": "B",
+              "text": "CheckTotal"
+            },
+            {
+              "id": "C",
+              "text": "CheckNum"
+            },
+            {
+              "id": "D",
+              "text": "Checksum"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Checksum."
+        },
+        {
+          "id": "q574",
+          "sourceQuestionNumber": 108,
+          "part": "Phần 10: PGP",
+          "question": "PGP đảm bảo tính xác thực thông điệp bằng cách:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Mã hóa/giải mã thông điệp"
+            },
+            {
+              "id": "B",
+              "text": "Sử dụng hàm băm có khóa MAC"
+            },
+            {
+              "id": "C",
+              "text": "Sử dụng hàm băm không khóa MDC"
+            },
+            {
+              "id": "D",
+              "text": "Tạo và kiểm tra chữ ký số"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Tạo và kiểm tra chữ ký số. Trang trắc nghiệm chấm B (MAC); theo lý thuyết là D. Nên hỏi thầy cô."
+        },
+        {
+          "id": "q575",
+          "sourceQuestionNumber": 109,
+          "part": "Phần 10: PGP",
+          "question": "PGP đảm bảo tính bí mật thông điệp bằng cách sử dụng:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Mã hóa khóa bất đối xứng sử dụng khóa phiên"
+            },
+            {
+              "id": "B",
+              "text": "Mã hóa khóa đối xứng sử dụng khóa phiên"
+            },
+            {
+              "id": "C",
+              "text": "Mã hóa khóa bất đối xứng sử dụng khóa công khai"
+            },
+            {
+              "id": "D",
+              "text": "Mã hóa khóa đối xứng sử dụng khóa công khai"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Mã hóa khóa đối xứng sử dụng khóa phiên. Bước 1: thư mã hóa bằng khóa phiên. Bước 2: khóa phiên mã hóa bằng khóa công khai người nhận."
+        },
+        {
+          "id": "q576",
+          "sourceQuestionNumber": 110,
+          "part": "Phần 10: PGP",
+          "question": "Khóa phiên trong PGP được gửi đến người nhận bằng cách:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Gửi dạng rõ trong tiêu đề thư"
+            },
+            {
+              "id": "B",
+              "text": "Mã hóa bằng khóa riêng của người nhận"
+            },
+            {
+              "id": "C",
+              "text": "Đọc qua điện thoại"
+            },
+            {
+              "id": "D",
+              "text": "Mã hóa bằng khóa công khai của người nhận rồi gửi kèm thông điệp"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Mã hóa bằng khóa công khai của người nhận rồi gửi kèm thông điệp."
+        },
+        {
+          "id": "q577",
+          "sourceQuestionNumber": 111,
+          "part": "Phần 10: PGP",
+          "question": "Khi tạo chữ ký số trong PGP, người gửi dùng:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Khóa phiên"
+            },
+            {
+              "id": "B",
+              "text": "Khóa riêng của người gửi"
+            },
+            {
+              "id": "C",
+              "text": "Khóa công khai của người gửi"
+            },
+            {
+              "id": "D",
+              "text": "Khóa công khai của người nhận"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Khóa riêng của người gửi."
+        },
+        {
+          "id": "q578",
+          "sourceQuestionNumber": 112,
+          "part": "Phần 10: PGP",
+          "question": "Để kiểm tra chữ ký số trong PGP, người nhận dùng:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Khóa riêng của người gửi"
+            },
+            {
+              "id": "B",
+              "text": "Khóa riêng của người nhận"
+            },
+            {
+              "id": "C",
+              "text": "Khóa công khai của người gửi"
+            },
+            {
+              "id": "D",
+              "text": "Khóa phiên"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Khóa công khai của người gửi."
+        },
+        {
+          "id": "q579",
+          "sourceQuestionNumber": 113,
+          "part": "Phần 11: Chứng chỉ số và PKI",
+          "question": "Tổ chức chính cấp phát chứng chỉ được gọi là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "CA"
+            },
+            {
+              "id": "B",
+              "text": "RA"
+            },
+            {
+              "id": "C",
+              "text": "LRA"
+            },
+            {
+              "id": "D",
+              "text": "CRL"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: CA."
+        },
+        {
+          "id": "q580",
+          "sourceQuestionNumber": 114,
+          "part": "Phần 11: Chứng chỉ số và PKI",
+          "question": "RA (Registration Authority) là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Thuật toán tạo khóa"
+            },
+            {
+              "id": "B",
+              "text": "Danh sách chứng chỉ bị thu hồi"
+            },
+            {
+              "id": "C",
+              "text": "Cơ quan đăng ký, xác minh danh tính người xin chứng chỉ rồi chuyển cho CA"
+            },
+            {
+              "id": "D",
+              "text": "Cơ quan trực tiếp ký và phát hành chứng chỉ"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Cơ quan đăng ký, xác minh danh tính người xin chứng chỉ rồi chuyển cho CA."
+        },
+        {
+          "id": "q581",
+          "sourceQuestionNumber": 115,
+          "part": "Phần 11: Chứng chỉ số và PKI",
+          "question": "LRA (Local Registration Authority) là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Máy chủ DNS nội bộ"
+            },
+            {
+              "id": "B",
+              "text": "Danh sách chứng chỉ hết hạn"
+            },
+            {
+              "id": "C",
+              "text": "Cơ quan đăng ký cục bộ, làm việc của RA tại một đơn vị hoặc địa phương"
+            },
+            {
+              "id": "D",
+              "text": "CA gốc cấp cao nhất"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Cơ quan đăng ký cục bộ, làm việc của RA tại một đơn vị hoặc địa phương."
+        },
+        {
+          "id": "q582",
+          "sourceQuestionNumber": 116,
+          "part": "Phần 11: Chứng chỉ số và PKI",
+          "question": "CRL (Certificate Revocation List) là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Danh sách chứng chỉ bị thu hồi trước hạn, do CA phát hành"
+            },
+            {
+              "id": "B",
+              "text": "Danh sách chứng chỉ mới cấp"
+            },
+            {
+              "id": "C",
+              "text": "Danh sách khóa riêng của người dùng"
+            },
+            {
+              "id": "D",
+              "text": "Danh sách các RA được phép hoạt động"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Danh sách chứng chỉ bị thu hồi trước hạn, do CA phát hành."
+        },
+        {
+          "id": "q583",
+          "sourceQuestionNumber": 117,
+          "part": "Phần 12: Điều khiển truy nhập và mô hình bảo mật",
+          "question": "Nguyên tắc bảo mật tài nguyên của mô hình Bell-LaPadula là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Đọc lên và ghi lên"
+            },
+            {
+              "id": "B",
+              "text": "Đọc xuống và ghi xuống"
+            },
+            {
+              "id": "C",
+              "text": "Đọc xuống và ghi lên"
+            },
+            {
+              "id": "D",
+              "text": "Đọc lên và ghi xuống"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Đọc xuống và ghi lên."
+        },
+        {
+          "id": "q584",
+          "sourceQuestionNumber": 118,
+          "part": "Phần 12: Điều khiển truy nhập và mô hình bảo mật",
+          "question": "Mô hình Bell-LaPadula tập trung bảo vệ:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Tính bí mật"
+            },
+            {
+              "id": "B",
+              "text": "Tính chống chối bỏ"
+            },
+            {
+              "id": "C",
+              "text": "Tính sẵn sàng"
+            },
+            {
+              "id": "D",
+              "text": "Tính toàn vẹn"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Tính bí mật."
+        },
+        {
+          "id": "q585",
+          "sourceQuestionNumber": 119,
+          "part": "Phần 12: Điều khiển truy nhập và mô hình bảo mật",
+          "question": "Mô hình Biba bảo vệ tính toàn vẹn theo nguyên tắc:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Đọc lên và ghi xuống"
+            },
+            {
+              "id": "B",
+              "text": "Đọc lên và ghi lên"
+            },
+            {
+              "id": "C",
+              "text": "Đọc xuống và ghi lên"
+            },
+            {
+              "id": "D",
+              "text": "Đọc xuống và ghi xuống"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Đọc lên và ghi xuống. Ngược với Bell-LaPadula."
+        },
+        {
+          "id": "q586",
+          "sourceQuestionNumber": 120,
+          "part": "Phần 12: Điều khiển truy nhập và mô hình bảo mật",
+          "question": "Ngoài Bell-LaPadula, còn những mô hình bảo mật nào?",
+          "options": [
+            {
+              "id": "A",
+              "text": "DES, AES, RSA"
+            },
+            {
+              "id": "B",
+              "text": "Biba, Clark-Wilson, Brewer-Nash (Chinese Wall)"
+            },
+            {
+              "id": "C",
+              "text": "TPS, MIS, DSS"
+            },
+            {
+              "id": "D",
+              "text": "TCP/IP, OSI, Waterfall"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Biba, Clark-Wilson, Brewer-Nash (Chinese Wall). Biba và Clark-Wilson: toàn vẹn. Brewer-Nash: tránh xung đột lợi ích."
+        },
+        {
+          "id": "q587",
+          "sourceQuestionNumber": 121,
+          "part": "Phần 12: Điều khiển truy nhập và mô hình bảo mật",
+          "question": "Mô hình Clark-Wilson bảo vệ toàn vẹn theo nguyên tắc:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Chỉ sửa dữ liệu qua giao dịch hợp lệ, kết hợp phân tách nhiệm vụ"
+            },
+            {
+              "id": "B",
+              "text": "Đọc xuống và ghi lên"
+            },
+            {
+              "id": "C",
+              "text": "Quyền thay đổi theo giờ trong ngày"
+            },
+            {
+              "id": "D",
+              "text": "Người dùng sửa trực tiếp mọi dữ liệu"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Chỉ sửa dữ liệu qua giao dịch hợp lệ, kết hợp phân tách nhiệm vụ."
+        },
+        {
+          "id": "q588",
+          "sourceQuestionNumber": 122,
+          "part": "Phần 12: Điều khiển truy nhập và mô hình bảo mật",
+          "question": "Bộ ba kiểm soát truy cập trong Clark-Wilson là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Chủ thể, chương trình (giao dịch), đối tượng"
+            },
+            {
+              "id": "B",
+              "text": "Người gửi, người nhận, CA"
+            },
+            {
+              "id": "C",
+              "text": "Bí mật, toàn vẹn, sẵn sàng"
+            },
+            {
+              "id": "D",
+              "text": "Xác thực, trao quyền, quản trị"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Chủ thể, chương trình (giao dịch), đối tượng."
+        },
+        {
+          "id": "q589",
+          "sourceQuestionNumber": 123,
+          "part": "Phần 12: Điều khiển truy nhập và mô hình bảo mật",
+          "question": "Mô hình Brewer-Nash (Chinese Wall) hoạt động theo nguyên tắc:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Quyền thay đổi theo lịch sử truy cập: đã xem dữ liệu công ty này thì không được xem của đối thủ"
+            },
+            {
+              "id": "B",
+              "text": "Mọi người được xem dữ liệu của mọi công ty"
+            },
+            {
+              "id": "C",
+              "text": "Chủ tệp tự cấp quyền cho người khác"
+            },
+            {
+              "id": "D",
+              "text": "Quyền cố định theo nhãn mật, không xét lịch sử"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Quyền thay đổi theo lịch sử truy cập: đã xem dữ liệu công ty này thì không được xem của đối thủ."
+        },
+        {
+          "id": "q590",
+          "sourceQuestionNumber": 124,
+          "part": "Phần 12: Điều khiển truy nhập và mô hình bảo mật",
+          "question": "Các mô hình điều khiển truy cập phổ biến là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "DAC, MAC, RBAC, Rule-BAC"
+            },
+            {
+              "id": "B",
+              "text": "CA, RA, LRA, CRL"
+            },
+            {
+              "id": "C",
+              "text": "SHA, MD5, MAC, MDC"
+            },
+            {
+              "id": "D",
+              "text": "TCP, UDP, ICMP, IP"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: DAC, MAC, RBAC, Rule-BAC."
+        },
+        {
+          "id": "q591",
+          "sourceQuestionNumber": 125,
+          "part": "Phần 12: Điều khiển truy nhập và mô hình bảo mật",
+          "question": "Phát biểu nào đúng với điều khiển truy nhập bắt buộc MAC?",
+          "options": [
+            {
+              "id": "A",
+              "text": "MAC cho phép người tạo đối tượng cấp quyền cho người dùng khác"
+            },
+            {
+              "id": "B",
+              "text": "MAC quản lý quyền truy nhập chặt chẽ hơn các cơ chế khác"
+            },
+            {
+              "id": "C",
+              "text": "MAC cấp quyền dựa trên tính nhạy cảm của thông tin và chính sách quản trị"
+            },
+            {
+              "id": "D",
+              "text": "MAC là cơ chế được sử dụng rộng rãi nhất"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: MAC cấp quyền dựa trên tính nhạy cảm của thông tin và chính sách quản trị. B nghe đúng nhưng nói chung chung, không phải định nghĩa."
+        },
+        {
+          "id": "q592",
+          "sourceQuestionNumber": 126,
+          "part": "Phần 12: Điều khiển truy nhập và mô hình bảo mật",
+          "question": "Cơ chế nào cho phép người tạo đối tượng cấp quyền cho người khác?",
+          "options": [
+            {
+              "id": "A",
+              "text": "RBAC"
+            },
+            {
+              "id": "B",
+              "text": "DAC"
+            },
+            {
+              "id": "C",
+              "text": "MAC"
+            },
+            {
+              "id": "D",
+              "text": "Rule-BAC"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: DAC."
+        },
+        {
+          "id": "q593",
+          "sourceQuestionNumber": 127,
+          "part": "Phần 12: Điều khiển truy nhập và mô hình bảo mật",
+          "question": "Cơ chế điều khiển truy nhập được dùng rộng rãi nhất là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "DAC"
+            },
+            {
+              "id": "B",
+              "text": "Chinese Wall"
+            },
+            {
+              "id": "C",
+              "text": "Clark-Wilson"
+            },
+            {
+              "id": "D",
+              "text": "MAC"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: DAC."
+        },
+        {
+          "id": "q594",
+          "sourceQuestionNumber": 128,
+          "part": "Phần 12: Điều khiển truy nhập và mô hình bảo mật",
+          "question": "Phát biểu nào đúng với điều khiển truy nhập dựa trên vai trò (RBAC)?",
+          "options": [
+            {
+              "id": "A",
+              "text": "RBAC cho phép người tạo đối tượng cấp quyền cho người dùng khác"
+            },
+            {
+              "id": "B",
+              "text": "RBAC là cơ chế được sử dụng rộng rãi nhất"
+            },
+            {
+              "id": "C",
+              "text": "RBAC cấp quyền dựa trên vai trò của người dùng trong tổ chức"
+            },
+            {
+              "id": "D",
+              "text": "RBAC cấp quyền dựa trên tính nhạy cảm của thông tin và chính sách quản trị"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: RBAC cấp quyền dựa trên vai trò của người dùng trong tổ chức. A, B là DAC; D là MAC."
+        },
+        {
+          "id": "q595",
+          "sourceQuestionNumber": 129,
+          "part": "Phần 12: Điều khiển truy nhập và mô hình bảo mật",
+          "question": "Người quản trị văn phòng được huấn luyện để sao lưu máy chủ. Phương pháp nào lý tưởng?",
+          "options": [
+            {
+              "id": "A",
+              "text": "MAC"
+            },
+            {
+              "id": "B",
+              "text": "DAC"
+            },
+            {
+              "id": "C",
+              "text": "Các mã thông báo bảo mật"
+            },
+            {
+              "id": "D",
+              "text": "RBAC"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: RBAC. Gán vai trò Backup Operator là đủ quyền, không cần toàn quyền quản trị."
+        },
+        {
+          "id": "q596",
+          "sourceQuestionNumber": 130,
+          "part": "Phần 12: Điều khiển truy nhập và mô hình bảo mật",
+          "question": "Vì sao chọn RBAC cho người làm sao lưu?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Vì không cần xác thực"
+            },
+            {
+              "id": "B",
+              "text": "Vì được cấp toàn quyền quản trị"
+            },
+            {
+              "id": "C",
+              "text": "Vì người đó tự cấp quyền cho mình"
+            },
+            {
+              "id": "D",
+              "text": "Gán vai trò sao lưu là có đúng quyền cần thiết"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Gán vai trò sao lưu là có đúng quyền cần thiết."
+        },
+        {
+          "id": "q597",
+          "sourceQuestionNumber": 131,
+          "part": "Phần 12: Điều khiển truy nhập và mô hình bảo mật",
+          "question": "Điều khiển truy nhập dựa trên luật (Rule-based) được dùng phổ biến trong:",
+          "options": [
+            {
+              "id": "A",
+              "text": "VPN"
+            },
+            {
+              "id": "B",
+              "text": "Firewall"
+            },
+            {
+              "id": "C",
+              "text": "SSL/TLS"
+            },
+            {
+              "id": "D",
+              "text": "Kerberos"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Firewall."
+        },
+        {
+          "id": "q598",
+          "sourceQuestionNumber": 132,
+          "part": "Phần 12: Điều khiển truy nhập và mô hình bảo mật",
+          "question": "Tường lửa áp dụng điều khiển truy nhập dựa trên luật bằng cách:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Cấp quyền theo chức vụ trong công ty"
+            },
+            {
+              "id": "B",
+              "text": "Để chủ gói tin tự cấp quyền"
+            },
+            {
+              "id": "C",
+              "text": "Kiểm tra vân tay người gửi"
+            },
+            {
+              "id": "D",
+              "text": "Cho phép hoặc chặn gói tin theo tập luật (IP, cổng, giao thức)"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Cho phép hoặc chặn gói tin theo tập luật (IP, cổng, giao thức)."
+        },
+        {
+          "id": "q599",
+          "sourceQuestionNumber": 133,
+          "part": "Phần 12: Điều khiển truy nhập và mô hình bảo mật",
+          "question": "Loại tấn công nào chiếm quyền truy nhập tài nguyên bằng cách lợi dụng cơ chế DAC?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Spoofing"
+            },
+            {
+              "id": "B",
+              "text": "Trojan horse"
+            },
+            {
+              "id": "C",
+              "text": "Man in the middle"
+            },
+            {
+              "id": "D",
+              "text": "Phishing"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Trojan horse."
+        },
+        {
+          "id": "q600",
+          "sourceQuestionNumber": 134,
+          "part": "Phần 12: Điều khiển truy nhập và mô hình bảo mật",
+          "question": "Vì sao DAC dễ bị Trojan horse lợi dụng?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Chương trình chạy với quyền của người dùng đang chạy nó"
+            },
+            {
+              "id": "B",
+              "text": "Vì DAC không cho ai truy cập tệp"
+            },
+            {
+              "id": "C",
+              "text": "Vì DAC không có khái niệm chủ sở hữu"
+            },
+            {
+              "id": "D",
+              "text": "Vì DAC luôn dùng nhãn mật cố định"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Chương trình chạy với quyền của người dùng đang chạy nó."
+        },
+        {
+          "id": "q601",
+          "sourceQuestionNumber": 135,
+          "part": "Phần 12: Điều khiển truy nhập và mô hình bảo mật",
+          "question": "Mô hình nào hạn chế được điểm yếu bị Trojan lợi dụng của DAC?",
+          "options": [
+            {
+              "id": "A",
+              "text": "MAC"
+            },
+            {
+              "id": "B",
+              "text": "Chia sẻ tài khoản chung"
+            },
+            {
+              "id": "C",
+              "text": "Không dùng xác thực"
+            },
+            {
+              "id": "D",
+              "text": "DAC mở rộng quyền"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: MAC. Người dùng không tự ý thay đổi được quyền trong MAC."
+        },
+        {
+          "id": "q602",
+          "sourceQuestionNumber": 136,
+          "part": "Phần 12: Điều khiển truy nhập và mô hình bảo mật",
+          "question": "Một hệ thống điều khiển truy nhập có thể được cấu thành từ các dịch vụ:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Xác thực, đăng nhập và trao quyền"
+            },
+            {
+              "id": "B",
+              "text": "Xác thực, trao quyền và quản trị"
+            },
+            {
+              "id": "C",
+              "text": "Xác thực, đăng nhập và kiểm toán"
+            },
+            {
+              "id": "D",
+              "text": "Xác thực, trao quyền và kiểm toán"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Xác thực, trao quyền và quản trị. Đừng nhầm với AAA (có Accounting)."
+        },
+        {
+          "id": "q603",
+          "sourceQuestionNumber": 137,
+          "part": "Phần 12: Điều khiển truy nhập và mô hình bảo mật",
+          "question": "Bộ lọc địa chỉ MAC được định nghĩa như:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Được phép truy cập đến một địa chỉ MAC nhất định"
+            },
+            {
+              "id": "B",
+              "text": "Ngăn chặn truy cập từ một địa chỉ MAC nhất định"
+            },
+            {
+              "id": "C",
+              "text": "Mã hóa địa chỉ MAC của thiết bị không dây"
+            },
+            {
+              "id": "D",
+              "text": "Tường lửa cá nhân"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Ngăn chặn truy cập từ một địa chỉ MAC nhất định. Theo trang trắc nghiệm; thực tế lọc MAC làm được cả cho phép lẫn chặn."
+        },
+        {
+          "id": "q604",
+          "sourceQuestionNumber": 138,
+          "part": "Phần 13: Xác thực người dùng",
+          "question": "Ưu điểm của token so với smart card trong điều khiển truy nhập là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Có cơ chế xác thực mạnh hơn"
+            },
+            {
+              "id": "B",
+              "text": "Có cơ chế xác thực đa dạng hơn"
+            },
+            {
+              "id": "C",
+              "text": "Được sử dụng rộng rãi hơn"
+            },
+            {
+              "id": "D",
+              "text": "Có chi phí rẻ hơn"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Có cơ chế xác thực mạnh hơn. Theo ngân hàng đề. So sánh này phụ thuộc loại thẻ, nên đối chiếu slide."
+        },
+        {
+          "id": "q605",
+          "sourceQuestionNumber": 139,
+          "part": "Phần 13: Xác thực người dùng",
+          "question": "Ưu điểm của thẻ thông minh so với thẻ bài đơn giản là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Không bao giờ bị mất"
+            },
+            {
+              "id": "B",
+              "text": "Không cần đầu đọc"
+            },
+            {
+              "id": "C",
+              "text": "Có chip xử lý và lưu trữ, mã hóa được dữ liệu, khó sao chép hơn"
+            },
+            {
+              "id": "D",
+              "text": "Không cần mã PIN trong mọi trường hợp"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Có chip xử lý và lưu trữ, mã hóa được dữ liệu, khó sao chép hơn."
+        },
+        {
+          "id": "q606",
+          "sourceQuestionNumber": 140,
+          "part": "Phần 13: Xác thực người dùng",
+          "question": "Một trong các nhược điểm chính của điều khiển truy nhập sinh trắc học là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Không được hỗ trợ rộng rãi"
+            },
+            {
+              "id": "B",
+              "text": "Chi phí đắt"
+            },
+            {
+              "id": "C",
+              "text": "Khó sử dụng"
+            },
+            {
+              "id": "D",
+              "text": "Công nghệ phức tạp"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Chi phí đắt."
+        },
+        {
+          "id": "q607",
+          "sourceQuestionNumber": 141,
+          "part": "Phần 13: Xác thực người dùng",
+          "question": "Sinh trắc học còn nhược điểm nào?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Phải nhớ mật khẩu dài"
+            },
+            {
+              "id": "B",
+              "text": "Nhận nhầm hoặc từ chối nhầm, khó thay đổi khi bị lộ, lo ngại riêng tư"
+            },
+            {
+              "id": "C",
+              "text": "Phải đổi khuôn mặt định kỳ"
+            },
+            {
+              "id": "D",
+              "text": "Người dùng hay quên vân tay"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Nhận nhầm hoặc từ chối nhầm, khó thay đổi khi bị lộ, lo ngại riêng tư."
+        },
+        {
+          "id": "q608",
+          "sourceQuestionNumber": 142,
+          "part": "Phần 13: Xác thực người dùng",
+          "question": "Ưu điểm chính của sinh trắc học là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Không bao giờ nhận nhầm"
+            },
+            {
+              "id": "B",
+              "text": "Chi phí rất rẻ"
+            },
+            {
+              "id": "C",
+              "text": "Gắn liền với cơ thể nên không bị quên, khó giả mạo"
+            },
+            {
+              "id": "D",
+              "text": "Dễ thay mới khi bị lộ"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Gắn liền với cơ thể nên không bị quên, khó giả mạo."
+        },
+        {
+          "id": "q609",
+          "sourceQuestionNumber": 143,
+          "part": "Phần 13: Xác thực người dùng",
+          "question": "Ví điện tử PayPal là một dạng:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Khóa mã (encrypted key)"
+            },
+            {
+              "id": "B",
+              "text": "Thẻ ATM"
+            },
+            {
+              "id": "C",
+              "text": "Thẻ bài (token)"
+            },
+            {
+              "id": "D",
+              "text": "Thẻ thông minh (smart card)"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Thẻ bài (token). Đề viết không chuẩn, nên đối chiếu slide."
+        },
+        {
+          "id": "q610",
+          "sourceQuestionNumber": 144,
+          "part": "Phần 14: Quản lý an toàn thông tin",
+          "question": "Một trong các nội dung rất quan trọng của quản lý an toàn thông tin là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Quản lý các ứng dụng"
+            },
+            {
+              "id": "B",
+              "text": "Quản lý hệ thống"
+            },
+            {
+              "id": "C",
+              "text": "Quản lý hệ điều hành"
+            },
+            {
+              "id": "D",
+              "text": "Quản lý rủi ro"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Quản lý rủi ro."
+        },
+        {
+          "id": "q611",
+          "sourceQuestionNumber": 145,
+          "part": "Phần 14: Quản lý an toàn thông tin",
+          "question": "Ngoài quản lý rủi ro, quản lý ATTT còn gồm:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Xác định tài sản, chính sách, biện pháp kiểm soát, đào tạo, xử lý sự cố, giám sát, tuân thủ"
+            },
+            {
+              "id": "B",
+              "text": "Thiết kế giao diện và quảng cáo sản phẩm"
+            },
+            {
+              "id": "C",
+              "text": "Chỉ cài phần mềm diệt virus"
+            },
+            {
+              "id": "D",
+              "text": "Chỉ mua thêm máy chủ"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Xác định tài sản, chính sách, biện pháp kiểm soát, đào tạo, xử lý sự cố, giám sát, tuân thủ."
+        },
+        {
+          "id": "q612",
+          "sourceQuestionNumber": 146,
+          "part": "Phần 14: Quản lý an toàn thông tin",
+          "question": "Quản lý rủi ro gồm các bước chính:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Mã hóa, giải mã, ký, kiểm tra"
+            },
+            {
+              "id": "B",
+              "text": "Phân tích, thiết kế, lập trình, kiểm thử"
+            },
+            {
+              "id": "C",
+              "text": "Nhận dạng, đánh giá, xử lý (kiểm soát), giám sát"
+            },
+            {
+              "id": "D",
+              "text": "Xác thực, trao quyền, quản trị, đăng xuất"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Nhận dạng, đánh giá, xử lý (kiểm soát), giám sát."
+        },
+        {
+          "id": "q613",
+          "sourceQuestionNumber": 147,
+          "part": "Phần 14: Quản lý an toàn thông tin",
+          "question": "Bộ tiêu chuẩn quốc tế về quản lý ATTT là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "ISO 9000"
+            },
+            {
+              "id": "B",
+              "text": "ISO 14000"
+            },
+            {
+              "id": "C",
+              "text": "ISO/IEC 27000"
+            },
+            {
+              "id": "D",
+              "text": "IEEE 802.11"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: ISO/IEC 27000. ISO/IEC 27001 quy định yêu cầu đối với hệ thống quản lý ATTT."
+        },
+        {
+          "id": "q614",
+          "sourceQuestionNumber": 148,
+          "part": "Phần 14: Quản lý an toàn thông tin",
+          "question": "Quản lý ATTT cần thực hiện theo chu trình lặp lại là do:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Các điều kiện bên trong và bên ngoài hệ thống thay đổi theo thời gian"
+            },
+            {
+              "id": "B",
+              "text": "Trình độ tin tặc cao và công cụ tấn công ngày càng phổ biến"
+            },
+            {
+              "id": "C",
+              "text": "Số lượng và khả năng phá hoại của phần mềm độc hại ngày càng tăng"
+            },
+            {
+              "id": "D",
+              "text": "Máy tính, HĐH và phần mềm được nâng cấp nhanh chóng"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Các điều kiện bên trong và bên ngoài hệ thống thay đổi theo thời gian. B, C, D chỉ là ví dụ của A."
+        },
+        {
+          "id": "q615",
+          "sourceQuestionNumber": 149,
+          "part": "Phần 14: Quản lý an toàn thông tin",
+          "question": "Chu trình quản lý ATTT thường áp dụng là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "OSI"
+            },
+            {
+              "id": "B",
+              "text": "AAA"
+            },
+            {
+              "id": "C",
+              "text": "PDCA (Plan, Do, Check, Act)"
+            },
+            {
+              "id": "D",
+              "text": "Waterfall"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: PDCA (Plan, Do, Check, Act)."
+        },
+        {
+          "id": "q616",
+          "sourceQuestionNumber": 150,
+          "part": "Phần 15: Các loại hệ thống thông tin",
+          "question": "Người sử dụng hệ thống thông tin quản lý (MIS) trong mô hình 4 loại HTTT là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Quản lý cao cấp"
+            },
+            {
+              "id": "B",
+              "text": "Giám đốc điều hành"
+            },
+            {
+              "id": "C",
+              "text": "Nhân viên"
+            },
+            {
+              "id": "D",
+              "text": "Quản lý bộ phận"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Quản lý bộ phận."
+        },
+        {
+          "id": "q617",
+          "sourceQuestionNumber": 151,
+          "part": "Phần 15: Các loại hệ thống thông tin",
+          "question": "Người sử dụng hệ thống xử lý giao dịch (TPS) là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Quản lý bộ phận"
+            },
+            {
+              "id": "B",
+              "text": "Quản lý cao cấp"
+            },
+            {
+              "id": "C",
+              "text": "Nhân viên"
+            },
+            {
+              "id": "D",
+              "text": "Giám đốc điều hành"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Nhân viên."
+        },
+        {
+          "id": "q618",
+          "sourceQuestionNumber": 152,
+          "part": "Phần 15: Các loại hệ thống thông tin",
+          "question": "Người sử dụng hệ thống trợ giúp ra quyết định (DSS) là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Nhân viên"
+            },
+            {
+              "id": "B",
+              "text": "Quản lý cao cấp"
+            },
+            {
+              "id": "C",
+              "text": "Quản lý bộ phận"
+            },
+            {
+              "id": "D",
+              "text": "Giám đốc điều hành"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Quản lý cao cấp."
+        },
+        {
+          "id": "q619",
+          "sourceQuestionNumber": 153,
+          "part": "Phần 15: Các loại hệ thống thông tin",
+          "question": "Người sử dụng hệ thống thông tin điều hành (ESS) là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Quản lý bộ phận"
+            },
+            {
+              "id": "B",
+              "text": "Quản lý cao cấp"
+            },
+            {
+              "id": "C",
+              "text": "Nhân viên"
+            },
+            {
+              "id": "D",
+              "text": "Giám đốc điều hành"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Giám đốc điều hành."
         }
       ]
     }
