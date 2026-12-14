@@ -1,6 +1,6 @@
 # FoIS — Fundamentals of Information Security
 
-Web luyện trắc nghiệm môn **Cơ sở An toàn Thông tin**, giao diện terminal xanh lá. Chạy thẳng trên trình duyệt, không cần đăng ký hay cài đặt.
+Web luyện trắc nghiệm môn **Cơ sở An toàn Thông tin**
 
 **Made by [icyr4zo](https://github.com/icyr4zo)**
 
