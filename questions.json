@@ -1,13 +1,14 @@
 {
   "title": "Ôn tập Cơ sở An toàn Thông tin – AWS301",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "language": "vi",
-  "source": "Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301 - Studocu.pdf + On_tap11_CSATTT.docx",
+  "source": "Câu Hỏi Ôn Tập An Toàn Thông Tin - Cơ Sở AWS301 - Studocu.pdf + On_tap11_CSATTT.docx + Bonus_CSATTT_cau_hoi.docx",
   "notes": [
     "Câu hỏi được trích xuất và chia thành 5 chương theo chủ đề để dùng cho website luyện tập.",
     "Đáp án được lấy từ phương án tô đỏ trong tài liệu khi có đánh dấu.",
     "Một số câu trong PDF không có phương án được đánh dấu; các câu đó để answer = null, không tự đoán đáp án.",
-    "Chương 6 gồm 153 câu bổ sung từ file On_tap11_CSATTT.docx (15 phần). Đáp án và giải thích lấy từ mục II của file, đã đối chiếu khớp với nội dung từng lựa chọn; không câu nào trùng với 5 chương trước."
+    "Chương 6 gồm 153 câu bổ sung từ file On_tap11_CSATTT.docx (15 phần). Đáp án và giải thích lấy từ mục II của file, đã đối chiếu khớp với nội dung từng lựa chọn; không câu nào trùng với 5 chương trước.",
+    "Chương 7 gồm 109 câu bổ sung từ file Bonus_CSATTT_cau_hoi.docx (9 mục). Đáp án và giải thích lấy từ mục II của file, đã đối chiếu khớp với nội dung từng lựa chọn; có 1 câu trùng với bộ cũ (được gộp bằng công tắc \"Gộp câu trùng\" trên web)."
   ],
   "chapters": [
     {
@@ -16243,6 +16244,2847 @@
           ],
           "answer": "D",
           "explanation": "Đáp án D đúng: Giám đốc điều hành."
+        }
+      ]
+    },
+    {
+      "id": "chuong-7",
+      "title": "Bổ sung: mốc thời gian, viết tắt, hàm băm, công cụ ATTT",
+      "description": "Câu hỏi bổ sung từ file Bonus_CSATTT_cau_hoi.docx, chia theo 9 mục. Mỗi câu ghi rõ mục trong trường \"part\".",
+      "questions": [
+        {
+          "id": "q620",
+          "sourceQuestionNumber": 1,
+          "part": "Mục 1: Mốc thời gian",
+          "question": "DES được công bố làm chuẩn vào năm nào?",
+          "options": [
+            {
+              "id": "A",
+              "text": "1969"
+            },
+            {
+              "id": "B",
+              "text": "2001"
+            },
+            {
+              "id": "C",
+              "text": "1985"
+            },
+            {
+              "id": "D",
+              "text": "1977"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: 1977."
+        },
+        {
+          "id": "q621",
+          "sourceQuestionNumber": 2,
+          "part": "Mục 1: Mốc thời gian",
+          "question": "AES được công bố làm chuẩn vào năm nào?",
+          "options": [
+            {
+              "id": "A",
+              "text": "2010"
+            },
+            {
+              "id": "B",
+              "text": "1977"
+            },
+            {
+              "id": "C",
+              "text": "1995"
+            },
+            {
+              "id": "D",
+              "text": "2001"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: 2001."
+        },
+        {
+          "id": "q622",
+          "sourceQuestionNumber": 3,
+          "part": "Mục 1: Mốc thời gian",
+          "question": "Thuật toán RSA ra đời vào năm nào?",
+          "options": [
+            {
+              "id": "A",
+              "text": "1977"
+            },
+            {
+              "id": "B",
+              "text": "2001"
+            },
+            {
+              "id": "C",
+              "text": "1991"
+            },
+            {
+              "id": "D",
+              "text": "1976"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: 1977. Dễ nhầm với 1976 là năm của Diffie-Hellman."
+        },
+        {
+          "id": "q623",
+          "sourceQuestionNumber": 4,
+          "part": "Mục 1: Mốc thời gian",
+          "question": "Trao đổi khóa Diffie-Hellman được công bố vào năm nào?",
+          "options": [
+            {
+              "id": "A",
+              "text": "1976"
+            },
+            {
+              "id": "B",
+              "text": "1977"
+            },
+            {
+              "id": "C",
+              "text": "1991"
+            },
+            {
+              "id": "D",
+              "text": "1988"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: 1976."
+        },
+        {
+          "id": "q624",
+          "sourceQuestionNumber": 5,
+          "part": "Mục 1: Mốc thời gian",
+          "question": "PGP ra đời năm nào, do ai phát triển?",
+          "options": [
+            {
+              "id": "A",
+              "text": "1976, Whitfield Diffie"
+            },
+            {
+              "id": "B",
+              "text": "1977, Ron Rivest"
+            },
+            {
+              "id": "C",
+              "text": "1991, Phil Zimmermann"
+            },
+            {
+              "id": "D",
+              "text": "2001, Joan Daemen"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: 1991, Phil Zimmermann."
+        },
+        {
+          "id": "q625",
+          "sourceQuestionNumber": 6,
+          "part": "Mục 1: Mốc thời gian",
+          "question": "Sâu Morris phát tán vào năm nào?",
+          "options": [
+            {
+              "id": "A",
+              "text": "1977"
+            },
+            {
+              "id": "B",
+              "text": "1988"
+            },
+            {
+              "id": "C",
+              "text": "2003"
+            },
+            {
+              "id": "D",
+              "text": "1995"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: 1988."
+        },
+        {
+          "id": "q626",
+          "sourceQuestionNumber": 7,
+          "part": "Mục 1: Mốc thời gian",
+          "question": "Luật An ninh mạng 2025 có hiệu lực từ ngày nào?",
+          "options": [
+            {
+              "id": "A",
+              "text": "01/07/2026"
+            },
+            {
+              "id": "B",
+              "text": "01/01/2026"
+            },
+            {
+              "id": "C",
+              "text": "01/01/2019"
+            },
+            {
+              "id": "D",
+              "text": "01/07/2016"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: 01/07/2026. Luật này thay thế Luật An toàn thông tin mạng 2015 và Luật An ninh mạng 2018. Nếu slide cũ vẫn ghi Luật 2015 thì hỏi thầy cô xem thi theo luật nào."
+        },
+        {
+          "id": "q627",
+          "sourceQuestionNumber": 8,
+          "part": "Mục 1: Mốc thời gian",
+          "question": "Luật An ninh mạng 2025 thay thế những luật nào?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Luật Công nghệ thông tin 2006 và Luật Bưu chính 2010"
+            },
+            {
+              "id": "B",
+              "text": "Luật Giao dịch điện tử 2005 và Luật Viễn thông 2009"
+            },
+            {
+              "id": "C",
+              "text": "Luật An toàn thông tin mạng 2015 và Luật An ninh mạng 2018"
+            },
+            {
+              "id": "D",
+              "text": "Chỉ thay thế Luật An ninh quốc gia 2004"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Luật An toàn thông tin mạng 2015 và Luật An ninh mạng 2018."
+        },
+        {
+          "id": "q628",
+          "sourceQuestionNumber": 9,
+          "part": "Mục 2: Từ viết tắt",
+          "question": "CIA trong an toàn thông tin là viết tắt của:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Confidentiality, Integrity, Availability"
+            },
+            {
+              "id": "B",
+              "text": "Certificate, Identity, Authentication"
+            },
+            {
+              "id": "C",
+              "text": "Control, Integrity, Access"
+            },
+            {
+              "id": "D",
+              "text": "Confidentiality, Identification, Authorization"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Confidentiality, Integrity, Availability."
+        },
+        {
+          "id": "q629",
+          "sourceQuestionNumber": 10,
+          "part": "Mục 2: Từ viết tắt",
+          "question": "DES là viết tắt của:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Data Encryption Standard"
+            },
+            {
+              "id": "B",
+              "text": "Digital Encryption System"
+            },
+            {
+              "id": "C",
+              "text": "Double Encryption Standard"
+            },
+            {
+              "id": "D",
+              "text": "Data Exchange Standard"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Data Encryption Standard."
+        },
+        {
+          "id": "q630",
+          "sourceQuestionNumber": 11,
+          "part": "Mục 2: Từ viết tắt",
+          "question": "AES là viết tắt của:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Advanced Encryption Standard"
+            },
+            {
+              "id": "B",
+              "text": "Applied Encryption Standard"
+            },
+            {
+              "id": "C",
+              "text": "Advanced Exchange System"
+            },
+            {
+              "id": "D",
+              "text": "Automatic Encryption System"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Advanced Encryption Standard."
+        },
+        {
+          "id": "q631",
+          "sourceQuestionNumber": 12,
+          "part": "Mục 2: Từ viết tắt",
+          "question": "RSA là tên viết tắt của:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Rijndael Symmetric Algorithm"
+            },
+            {
+              "id": "B",
+              "text": "Remote Security Authentication"
+            },
+            {
+              "id": "C",
+              "text": "Rivest, Shamir, Adleman (tên 3 tác giả)"
+            },
+            {
+              "id": "D",
+              "text": "Random Secure Algorithm"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Rivest, Shamir, Adleman (tên 3 tác giả)."
+        },
+        {
+          "id": "q632",
+          "sourceQuestionNumber": 13,
+          "part": "Mục 2: Từ viết tắt",
+          "question": "IDEA là viết tắt của:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Integrated Digital Encryption Architecture"
+            },
+            {
+              "id": "B",
+              "text": "International Digital Evidence Authority"
+            },
+            {
+              "id": "C",
+              "text": "International Data Encryption Algorithm"
+            },
+            {
+              "id": "D",
+              "text": "Internet Data Exchange Application"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: International Data Encryption Algorithm."
+        },
+        {
+          "id": "q633",
+          "sourceQuestionNumber": 14,
+          "part": "Mục 2: Từ viết tắt",
+          "question": "ECC là viết tắt của:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Elliptic Curve Cryptography"
+            },
+            {
+              "id": "B",
+              "text": "Encrypted Certificate Control"
+            },
+            {
+              "id": "C",
+              "text": "Extended Cipher Chain"
+            },
+            {
+              "id": "D",
+              "text": "Electronic Code Cipher"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Elliptic Curve Cryptography."
+        },
+        {
+          "id": "q634",
+          "sourceQuestionNumber": 15,
+          "part": "Mục 2: Từ viết tắt",
+          "question": "MD5 là viết tắt của:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Modified Data 5"
+            },
+            {
+              "id": "B",
+              "text": "Message Decryption 5"
+            },
+            {
+              "id": "C",
+              "text": "Master Digest 5"
+            },
+            {
+              "id": "D",
+              "text": "Message Digest 5"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Message Digest 5."
+        },
+        {
+          "id": "q635",
+          "sourceQuestionNumber": 16,
+          "part": "Mục 2: Từ viết tắt",
+          "question": "SHA là viết tắt của:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Symmetric Hash Algorithm"
+            },
+            {
+              "id": "B",
+              "text": "Secure Hash Algorithm"
+            },
+            {
+              "id": "C",
+              "text": "Secret Hash Authentication"
+            },
+            {
+              "id": "D",
+              "text": "Standard Hash Application"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Secure Hash Algorithm."
+        },
+        {
+          "id": "q636",
+          "sourceQuestionNumber": 17,
+          "part": "Mục 2: Từ viết tắt",
+          "question": "MAC trong \"Message Authentication Code\" là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Điều khiển truy nhập bắt buộc"
+            },
+            {
+              "id": "B",
+              "text": "Địa chỉ card mạng"
+            },
+            {
+              "id": "C",
+              "text": "Mã xác thực thông điệp (băm có khóa)"
+            },
+            {
+              "id": "D",
+              "text": "Mã hóa khối"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Mã xác thực thông điệp (băm có khóa)."
+        },
+        {
+          "id": "q637",
+          "sourceQuestionNumber": 18,
+          "part": "Mục 2: Từ viết tắt",
+          "question": "MAC trong \"Mandatory Access Control\" là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Điều khiển truy nhập bắt buộc"
+            },
+            {
+              "id": "B",
+              "text": "Địa chỉ card mạng"
+            },
+            {
+              "id": "C",
+              "text": "Điều khiển truy nhập theo vai trò"
+            },
+            {
+              "id": "D",
+              "text": "Mã xác thực thông điệp"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Điều khiển truy nhập bắt buộc."
+        },
+        {
+          "id": "q638",
+          "sourceQuestionNumber": 19,
+          "part": "Mục 2: Từ viết tắt",
+          "question": "MAC trong \"Media Access Control\" là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Mã xác thực thông điệp"
+            },
+            {
+              "id": "B",
+              "text": "Mã phát hiện thay đổi"
+            },
+            {
+              "id": "C",
+              "text": "Địa chỉ card mạng"
+            },
+            {
+              "id": "D",
+              "text": "Điều khiển truy nhập bắt buộc"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Địa chỉ card mạng. MAC có 3 nghĩa, nhìn ngữ cảnh: mã hóa, điều khiển truy nhập hay địa chỉ mạng."
+        },
+        {
+          "id": "q639",
+          "sourceQuestionNumber": 20,
+          "part": "Mục 2: Từ viết tắt",
+          "question": "DAC là viết tắt của:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Distributed Authentication Control"
+            },
+            {
+              "id": "B",
+              "text": "Discretionary Access Control"
+            },
+            {
+              "id": "C",
+              "text": "Digital Authorization Certificate"
+            },
+            {
+              "id": "D",
+              "text": "Dynamic Access Control"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Discretionary Access Control."
+        },
+        {
+          "id": "q640",
+          "sourceQuestionNumber": 21,
+          "part": "Mục 2: Từ viết tắt",
+          "question": "RBAC là viết tắt của:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Role-Based Access Control"
+            },
+            {
+              "id": "B",
+              "text": "Remote-Based Access Control"
+            },
+            {
+              "id": "C",
+              "text": "Resource-Based Authentication Control"
+            },
+            {
+              "id": "D",
+              "text": "Rule-Based Access Control"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Role-Based Access Control. Đừng nhầm với Rule-BAC (theo luật)."
+        },
+        {
+          "id": "q641",
+          "sourceQuestionNumber": 22,
+          "part": "Mục 2: Từ viết tắt",
+          "question": "PGP là viết tắt của:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Private Group Protocol"
+            },
+            {
+              "id": "B",
+              "text": "Protected Guard Program"
+            },
+            {
+              "id": "C",
+              "text": "Public Gateway Protection"
+            },
+            {
+              "id": "D",
+              "text": "Pretty Good Privacy"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Pretty Good Privacy."
+        },
+        {
+          "id": "q642",
+          "sourceQuestionNumber": 23,
+          "part": "Mục 2: Từ viết tắt",
+          "question": "PKI là viết tắt của:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Public Key Infrastructure"
+            },
+            {
+              "id": "B",
+              "text": "Protected Key Identity"
+            },
+            {
+              "id": "C",
+              "text": "Private Key Integration"
+            },
+            {
+              "id": "D",
+              "text": "Public Kernel Interface"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Public Key Infrastructure."
+        },
+        {
+          "id": "q643",
+          "sourceQuestionNumber": 24,
+          "part": "Mục 2: Từ viết tắt",
+          "question": "CA là viết tắt của:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Certificate Authority"
+            },
+            {
+              "id": "B",
+              "text": "Cipher Authentication"
+            },
+            {
+              "id": "C",
+              "text": "Certified Algorithm"
+            },
+            {
+              "id": "D",
+              "text": "Central Access"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Certificate Authority."
+        },
+        {
+          "id": "q644",
+          "sourceQuestionNumber": 25,
+          "part": "Mục 2: Từ viết tắt",
+          "question": "RA là viết tắt của:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Registration Authority"
+            },
+            {
+              "id": "B",
+              "text": "Remote Access"
+            },
+            {
+              "id": "C",
+              "text": "Root Authority"
+            },
+            {
+              "id": "D",
+              "text": "Random Algorithm"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Registration Authority."
+        },
+        {
+          "id": "q645",
+          "sourceQuestionNumber": 26,
+          "part": "Mục 2: Từ viết tắt",
+          "question": "CRL là viết tắt của:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Cipher Rotation List"
+            },
+            {
+              "id": "B",
+              "text": "Certificate Revocation List"
+            },
+            {
+              "id": "C",
+              "text": "Central Revocation Log"
+            },
+            {
+              "id": "D",
+              "text": "Certificate Registration Level"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Certificate Revocation List."
+        },
+        {
+          "id": "q646",
+          "sourceQuestionNumber": 27,
+          "part": "Mục 2: Từ viết tắt",
+          "question": "IDS và IPS là viết tắt của:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Intrusion Detection System và Intrusion Prevention System"
+            },
+            {
+              "id": "B",
+              "text": "Identity Detection System và Identity Protection Service"
+            },
+            {
+              "id": "C",
+              "text": "Intrusion Defense Software và Intrusion Policy System"
+            },
+            {
+              "id": "D",
+              "text": "Internet Defense System và Internet Protection System"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Intrusion Detection System và Intrusion Prevention System."
+        },
+        {
+          "id": "q647",
+          "sourceQuestionNumber": 28,
+          "part": "Mục 2: Từ viết tắt",
+          "question": "DoS và DDoS là viết tắt của:",
+          "options": [
+            {
+              "id": "A",
+              "text": "(Dynamic) Disk Operating System"
+            },
+            {
+              "id": "B",
+              "text": "(Direct) Denial of Server"
+            },
+            {
+              "id": "C",
+              "text": "(Distributed) Denial of Service"
+            },
+            {
+              "id": "D",
+              "text": "(Digital) Data Output Service"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: (Distributed) Denial of Service."
+        },
+        {
+          "id": "q648",
+          "sourceQuestionNumber": 29,
+          "part": "Mục 2: Từ viết tắt",
+          "question": "VPN là viết tắt của:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Virtual Protocol Node"
+            },
+            {
+              "id": "B",
+              "text": "Variable Packet Network"
+            },
+            {
+              "id": "C",
+              "text": "Verified Public Network"
+            },
+            {
+              "id": "D",
+              "text": "Virtual Private Network"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Virtual Private Network."
+        },
+        {
+          "id": "q649",
+          "sourceQuestionNumber": 30,
+          "part": "Mục 2: Từ viết tắt",
+          "question": "MDC là gì?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Một phiên bản của MD5 có khóa"
+            },
+            {
+              "id": "B",
+              "text": "Mã hóa dữ liệu bằng khóa công khai"
+            },
+            {
+              "id": "C",
+              "text": "Message Delivery Control, giao thức gửi thư"
+            },
+            {
+              "id": "D",
+              "text": "Modification Detection Code, tên gọi loại băm không khóa"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Modification Detection Code, tên gọi loại băm không khóa."
+        },
+        {
+          "id": "q650",
+          "sourceQuestionNumber": 31,
+          "part": "Mục 2: Từ viết tắt",
+          "question": "Hàm băm có khóa (ví dụ HMAC) được gọi là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "MDC"
+            },
+            {
+              "id": "B",
+              "text": "PKI"
+            },
+            {
+              "id": "C",
+              "text": "MAC"
+            },
+            {
+              "id": "D",
+              "text": "CRL"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: MAC."
+        },
+        {
+          "id": "q651",
+          "sourceQuestionNumber": 32,
+          "part": "Mục 3: Hàm băm",
+          "question": "Khối đầu vào của MD2 là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "1024 bit"
+            },
+            {
+              "id": "B",
+              "text": "512 bit"
+            },
+            {
+              "id": "C",
+              "text": "128 bit"
+            },
+            {
+              "id": "D",
+              "text": "64 bit"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: 128 bit. MD2 là ngoại lệ, các hàm khác chủ yếu 512."
+        },
+        {
+          "id": "q652",
+          "sourceQuestionNumber": 33,
+          "part": "Mục 3: Hàm băm",
+          "question": "Khối đầu vào và đầu ra của MD4 lần lượt là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "512 bit và 128 bit"
+            },
+            {
+              "id": "B",
+              "text": "128 bit và 512 bit"
+            },
+            {
+              "id": "C",
+              "text": "512 bit và 160 bit"
+            },
+            {
+              "id": "D",
+              "text": "1024 bit và 128 bit"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: 512 bit và 128 bit."
+        },
+        {
+          "id": "q653",
+          "sourceQuestionNumber": 34,
+          "part": "Mục 3: Hàm băm",
+          "question": "Khối đầu vào và đầu ra của MD5 lần lượt là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "128 bit và 512 bit"
+            },
+            {
+              "id": "B",
+              "text": "512 bit và 128 bit"
+            },
+            {
+              "id": "C",
+              "text": "512 bit và 160 bit"
+            },
+            {
+              "id": "D",
+              "text": "1024 bit và 128 bit"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: 512 bit và 128 bit."
+        },
+        {
+          "id": "q654",
+          "sourceQuestionNumber": 35,
+          "part": "Mục 3: Hàm băm",
+          "question": "Khối đầu vào và đầu ra của SHA-1 lần lượt là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "160 bit và 512 bit"
+            },
+            {
+              "id": "B",
+              "text": "512 bit và 128 bit"
+            },
+            {
+              "id": "C",
+              "text": "1024 bit và 160 bit"
+            },
+            {
+              "id": "D",
+              "text": "512 bit và 160 bit"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: 512 bit và 160 bit."
+        },
+        {
+          "id": "q655",
+          "sourceQuestionNumber": 36,
+          "part": "Mục 3: Hàm băm",
+          "question": "RIPEMD-160 có khối đầu vào và đầu ra lần lượt là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "1024 bit và 160 bit"
+            },
+            {
+              "id": "B",
+              "text": "512 bit và 128 bit"
+            },
+            {
+              "id": "C",
+              "text": "160 bit và 512 bit"
+            },
+            {
+              "id": "D",
+              "text": "512 bit và 160 bit"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: 512 bit và 160 bit."
+        },
+        {
+          "id": "q656",
+          "sourceQuestionNumber": 37,
+          "part": "Mục 3: Hàm băm",
+          "question": "Khối đầu vào và đầu ra của SHA-224 lần lượt là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "512 bit và 224 bit"
+            },
+            {
+              "id": "B",
+              "text": "512 bit và 256 bit"
+            },
+            {
+              "id": "C",
+              "text": "224 bit và 512 bit"
+            },
+            {
+              "id": "D",
+              "text": "1024 bit và 224 bit"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: 512 bit và 224 bit."
+        },
+        {
+          "id": "q657",
+          "sourceQuestionNumber": 38,
+          "part": "Mục 3: Hàm băm",
+          "question": "Khối đầu vào và đầu ra của SHA-256 lần lượt là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "1024 bit và 256 bit"
+            },
+            {
+              "id": "B",
+              "text": "512 bit và 160 bit"
+            },
+            {
+              "id": "C",
+              "text": "256 bit và 512 bit"
+            },
+            {
+              "id": "D",
+              "text": "512 bit và 256 bit"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: 512 bit và 256 bit."
+        },
+        {
+          "id": "q658",
+          "sourceQuestionNumber": 39,
+          "part": "Mục 3: Hàm băm",
+          "question": "Khối đầu vào và đầu ra của SHA-384 lần lượt là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "1024 bit và 512 bit"
+            },
+            {
+              "id": "B",
+              "text": "1024 bit và 384 bit"
+            },
+            {
+              "id": "C",
+              "text": "384 bit và 1024 bit"
+            },
+            {
+              "id": "D",
+              "text": "512 bit và 384 bit"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: 1024 bit và 384 bit."
+        },
+        {
+          "id": "q659",
+          "sourceQuestionNumber": 40,
+          "part": "Mục 3: Hàm băm",
+          "question": "Khối đầu vào và đầu ra của SHA-512 lần lượt là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "512 bit và 1024 bit"
+            },
+            {
+              "id": "B",
+              "text": "1024 bit và 384 bit"
+            },
+            {
+              "id": "C",
+              "text": "1024 bit và 512 bit"
+            },
+            {
+              "id": "D",
+              "text": "512 bit và 512 bit"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: 1024 bit và 512 bit. Mẹo: khối vào chủ yếu 512, chỉ SHA-384 và SHA-512 dùng 1024. Đi thi thường chỉ hỏi MD5 = 128, SHA-1 = 160, SHA-256 = 256."
+        },
+        {
+          "id": "q660",
+          "sourceQuestionNumber": 41,
+          "part": "Mục 3: Hàm băm",
+          "question": "Hàm băm nào có khối đầu vào khác 512 bit?",
+          "options": [
+            {
+              "id": "A",
+              "text": "MD5"
+            },
+            {
+              "id": "B",
+              "text": "SHA-512"
+            },
+            {
+              "id": "C",
+              "text": "SHA-256"
+            },
+            {
+              "id": "D",
+              "text": "SHA-1"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: SHA-512."
+        },
+        {
+          "id": "q661",
+          "sourceQuestionNumber": 42,
+          "part": "Mục 3: Hàm băm",
+          "question": "Khi đệm thông điệp trong SHA-512, thông điệp được mở rộng đến khi còn thiếu bao nhiêu bit thì chia hết cho 1024?",
+          "options": [
+            {
+              "id": "A",
+              "text": "512 bit"
+            },
+            {
+              "id": "B",
+              "text": "64 bit"
+            },
+            {
+              "id": "C",
+              "text": "128 bit"
+            },
+            {
+              "id": "D",
+              "text": "1024 bit"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: 128 bit. 128 bit cuối dùng để ghi độ dài thông điệp gốc."
+        },
+        {
+          "id": "q662",
+          "sourceQuestionNumber": 43,
+          "part": "Mục 3: Hàm băm",
+          "question": "Với MD5, SHA-1, SHA-256, thông điệp được đệm đến khi còn thiếu bao nhiêu bit thì chia hết cho 512?",
+          "options": [
+            {
+              "id": "A",
+              "text": "128 bit"
+            },
+            {
+              "id": "B",
+              "text": "64 bit"
+            },
+            {
+              "id": "C",
+              "text": "512 bit"
+            },
+            {
+              "id": "D",
+              "text": "32 bit"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: 64 bit."
+        },
+        {
+          "id": "q663",
+          "sourceQuestionNumber": 44,
+          "part": "Mục 3: Hàm băm",
+          "question": "MD4 xử lý mỗi khối qua bao nhiêu vòng, bước?",
+          "options": [
+            {
+              "id": "A",
+              "text": "5 vòng, 80 bước"
+            },
+            {
+              "id": "B",
+              "text": "4 vòng, 64 bước"
+            },
+            {
+              "id": "C",
+              "text": "2 vòng, 32 bước"
+            },
+            {
+              "id": "D",
+              "text": "3 vòng, 48 bước"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: 3 vòng, 48 bước."
+        },
+        {
+          "id": "q664",
+          "sourceQuestionNumber": 45,
+          "part": "Mục 3: Hàm băm",
+          "question": "MD5 xử lý mỗi khối qua bao nhiêu vòng, bước?",
+          "options": [
+            {
+              "id": "A",
+              "text": "8 vòng, 128 bước"
+            },
+            {
+              "id": "B",
+              "text": "3 vòng, 48 bước"
+            },
+            {
+              "id": "C",
+              "text": "5 vòng, 80 bước"
+            },
+            {
+              "id": "D",
+              "text": "4 vòng, 64 bước"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: 4 vòng, 64 bước."
+        },
+        {
+          "id": "q665",
+          "sourceQuestionNumber": 46,
+          "part": "Mục 3: Hàm băm",
+          "question": "SHA-1 chạy bao nhiêu bước, bộ đệm là bao nhiêu?",
+          "options": [
+            {
+              "id": "A",
+              "text": "64 bước, 8 từ × 32 bit"
+            },
+            {
+              "id": "B",
+              "text": "80 bước, 5 từ × 32 bit"
+            },
+            {
+              "id": "C",
+              "text": "64 bước, 4 từ × 32 bit"
+            },
+            {
+              "id": "D",
+              "text": "80 bước, 8 từ × 64 bit"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: 80 bước, 5 từ × 32 bit."
+        },
+        {
+          "id": "q666",
+          "sourceQuestionNumber": 47,
+          "part": "Mục 3: Hàm băm",
+          "question": "SHA-224 và SHA-256 chạy bao nhiêu vòng, bộ đệm là bao nhiêu?",
+          "options": [
+            {
+              "id": "A",
+              "text": "80 vòng, 8 từ × 64 bit"
+            },
+            {
+              "id": "B",
+              "text": "64 vòng, 4 từ × 32 bit"
+            },
+            {
+              "id": "C",
+              "text": "80 vòng, 5 từ × 32 bit"
+            },
+            {
+              "id": "D",
+              "text": "64 vòng, 8 từ × 32 bit"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: 64 vòng, 8 từ × 32 bit."
+        },
+        {
+          "id": "q667",
+          "sourceQuestionNumber": 48,
+          "part": "Mục 3: Hàm băm",
+          "question": "SHA-384 và SHA-512 chạy bao nhiêu vòng, bộ đệm là bao nhiêu?",
+          "options": [
+            {
+              "id": "A",
+              "text": "64 vòng, 8 từ × 32 bit"
+            },
+            {
+              "id": "B",
+              "text": "80 vòng, 8 từ × 64 bit"
+            },
+            {
+              "id": "C",
+              "text": "64 vòng, 4 từ × 64 bit"
+            },
+            {
+              "id": "D",
+              "text": "80 vòng, 5 từ × 32 bit"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: 80 vòng, 8 từ × 64 bit. Mẹo: SHA-256 chạy 64 vòng, SHA-512 chạy 80 vòng."
+        },
+        {
+          "id": "q668",
+          "sourceQuestionNumber": 49,
+          "part": "Mục 4: Mật mã cổ điển và tấn công mã đối xứng",
+          "question": "Mã thay thế cổ điển có mấy loại?",
+          "options": [
+            {
+              "id": "A",
+              "text": "2"
+            },
+            {
+              "id": "B",
+              "text": "3"
+            },
+            {
+              "id": "C",
+              "text": "4"
+            },
+            {
+              "id": "D",
+              "text": "5"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: 2."
+        },
+        {
+          "id": "q669",
+          "sourceQuestionNumber": 50,
+          "part": "Mục 4: Mật mã cổ điển và tấn công mã đối xứng",
+          "question": "Thay thế đơn bảng (monoalphabetic) là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Cùng một chữ được thay bằng nhiều chữ tùy vị trí, ví dụ Vigenère"
+            },
+            {
+              "id": "B",
+              "text": "Một chữ luôn được thay bằng cùng một chữ, ví dụ Caesar"
+            },
+            {
+              "id": "C",
+              "text": "Thay đổi vị trí các chữ mà không đổi chữ"
+            },
+            {
+              "id": "D",
+              "text": "Thay từng cặp chữ bằng bảng 5 × 5"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Một chữ luôn được thay bằng cùng một chữ, ví dụ Caesar."
+        },
+        {
+          "id": "q670",
+          "sourceQuestionNumber": 51,
+          "part": "Mục 4: Mật mã cổ điển và tấn công mã đối xứng",
+          "question": "Thay thế đa bảng (polyalphabetic) là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Chỉ thay các chữ nguyên âm"
+            },
+            {
+              "id": "B",
+              "text": "Một chữ luôn được thay bằng cùng một chữ, ví dụ Caesar"
+            },
+            {
+              "id": "C",
+              "text": "Đổi chỗ các chữ theo hàng và cột"
+            },
+            {
+              "id": "D",
+              "text": "Cùng một chữ có thể thay bằng nhiều chữ khác nhau tùy vị trí, ví dụ Vigenère"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Cùng một chữ có thể thay bằng nhiều chữ khác nhau tùy vị trí, ví dụ Vigenère."
+        },
+        {
+          "id": "q671",
+          "sourceQuestionNumber": 52,
+          "part": "Mục 4: Mật mã cổ điển và tấn công mã đối xứng",
+          "question": "Tiếp cận tấn công mã đối xứng có mấy cách?",
+          "options": [
+            {
+              "id": "A",
+              "text": "5"
+            },
+            {
+              "id": "B",
+              "text": "3"
+            },
+            {
+              "id": "C",
+              "text": "2"
+            },
+            {
+              "id": "D",
+              "text": "1"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: 2."
+        },
+        {
+          "id": "q672",
+          "sourceQuestionNumber": 53,
+          "part": "Mục 4: Mật mã cổ điển và tấn công mã đối xứng",
+          "question": "Hai cách tiếp cận tấn công mã đối xứng là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Vét cạn và phishing"
+            },
+            {
+              "id": "B",
+              "text": "Thám mã (cryptanalysis) và vét cạn (brute force)"
+            },
+            {
+              "id": "C",
+              "text": "Thám mã và tấn công từ điển"
+            },
+            {
+              "id": "D",
+              "text": "Nghe lén và giả mạo"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Thám mã (cryptanalysis) và vét cạn (brute force)."
+        },
+        {
+          "id": "q673",
+          "sourceQuestionNumber": 54,
+          "part": "Mục 4: Mật mã cổ điển và tấn công mã đối xứng",
+          "question": "Thám mã (cryptanalysis) là cách tấn công dựa vào:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Việc thử tất cả các khóa có thể"
+            },
+            {
+              "id": "B",
+              "text": "Đặc điểm của thuật toán và một số bản rõ, bản mã mẫu để suy ra khóa hoặc bản rõ"
+            },
+            {
+              "id": "C",
+              "text": "Việc chặn bắt khóa trên đường truyền"
+            },
+            {
+              "id": "D",
+              "text": "Việc lừa người dùng tiết lộ khóa"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Đặc điểm của thuật toán và một số bản rõ, bản mã mẫu để suy ra khóa hoặc bản rõ."
+        },
+        {
+          "id": "q674",
+          "sourceQuestionNumber": 55,
+          "part": "Mục 4: Mật mã cổ điển và tấn công mã đối xứng",
+          "question": "Vét cạn (brute force) là cách tấn công:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Giả mạo chứng chỉ số"
+            },
+            {
+              "id": "B",
+              "text": "Thử tất cả các khóa cho đến khi ra bản rõ có nghĩa"
+            },
+            {
+              "id": "C",
+              "text": "Dựa vào đặc điểm toán học của thuật toán"
+            },
+            {
+              "id": "D",
+              "text": "Chỉ thử một danh sách mật khẩu hay dùng"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Thử tất cả các khóa cho đến khi ra bản rõ có nghĩa."
+        },
+        {
+          "id": "q675",
+          "sourceQuestionNumber": 56,
+          "part": "Mục 5: Khóa công khai: độ khó và Diffie-Hellman",
+          "question": "Độ an toàn của Diffie-Hellman dựa trên:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Độ khó của bài toán logarit rời rạc"
+            },
+            {
+              "id": "B",
+              "text": "Độ bảo mật của khóa dùng chung cũ"
+            },
+            {
+              "id": "C",
+              "text": "Độ khó của bài toán đường cong elliptic"
+            },
+            {
+              "id": "D",
+              "text": "Độ khó của việc phân tích số lớn ra thừa số nguyên tố"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Độ khó của bài toán logarit rời rạc."
+        },
+        {
+          "id": "q676",
+          "sourceQuestionNumber": 57,
+          "part": "Mục 5: Khóa công khai: độ khó và Diffie-Hellman",
+          "question": "Diffie-Hellman dùng để:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Trao đổi khóa"
+            },
+            {
+              "id": "B",
+              "text": "Chỉ ký số"
+            },
+            {
+              "id": "C",
+              "text": "Băm thông điệp"
+            },
+            {
+              "id": "D",
+              "text": "Mã hóa dữ liệu lớn"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Trao đổi khóa."
+        },
+        {
+          "id": "q677",
+          "sourceQuestionNumber": 58,
+          "part": "Mục 5: Khóa công khai: độ khó và Diffie-Hellman",
+          "question": "ElGamal dựa trên độ khó của bài toán nào, dùng để làm gì?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Logarit rời rạc; chỉ trao đổi khóa"
+            },
+            {
+              "id": "B",
+              "text": "Đường cong elliptic; chỉ trao đổi khóa"
+            },
+            {
+              "id": "C",
+              "text": "Phân tích thừa số; chỉ ký số"
+            },
+            {
+              "id": "D",
+              "text": "Logarit rời rạc; mã hóa và ký số"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Logarit rời rạc; mã hóa và ký số."
+        },
+        {
+          "id": "q678",
+          "sourceQuestionNumber": 59,
+          "part": "Mục 5: Khóa công khai: độ khó và Diffie-Hellman",
+          "question": "DSA/DSS dựa trên độ khó của bài toán nào, dùng để làm gì?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Logarit rời rạc; chỉ ký số"
+            },
+            {
+              "id": "B",
+              "text": "Logarit rời rạc; mã hóa dữ liệu"
+            },
+            {
+              "id": "C",
+              "text": "Phân tích thừa số; trao đổi khóa"
+            },
+            {
+              "id": "D",
+              "text": "Phân tích thừa số; mã hóa và ký số"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Logarit rời rạc; chỉ ký số."
+        },
+        {
+          "id": "q679",
+          "sourceQuestionNumber": 60,
+          "part": "Mục 5: Khóa công khai: độ khó và Diffie-Hellman",
+          "question": "RSA dựa trên độ khó của bài toán nào?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Logarit rời rạc trên đường cong elliptic"
+            },
+            {
+              "id": "B",
+              "text": "Phân tích số lớn ra thừa số nguyên tố"
+            },
+            {
+              "id": "C",
+              "text": "Logarit rời rạc"
+            },
+            {
+              "id": "D",
+              "text": "Tìm ước chung lớn nhất"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Phân tích số lớn ra thừa số nguyên tố. Mẹo: đề ghi \"số nguyên lớn\", \"thừa số\" thì chọn RSA; ghi \"logarit rời rạc\" thì chọn DH, ElGamal, DSA."
+        },
+        {
+          "id": "q680",
+          "sourceQuestionNumber": 61,
+          "part": "Mục 5: Khóa công khai: độ khó và Diffie-Hellman",
+          "question": "ECC (ECDH, ECDSA) dựa trên độ khó của bài toán nào?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Logarit rời rạc thông thường"
+            },
+            {
+              "id": "B",
+              "text": "Tìm khóa bằng vét cạn"
+            },
+            {
+              "id": "C",
+              "text": "Logarit rời rạc trên đường cong elliptic"
+            },
+            {
+              "id": "D",
+              "text": "Phân tích số lớn ra thừa số nguyên tố"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Logarit rời rạc trên đường cong elliptic."
+        },
+        {
+          "id": "q681",
+          "sourceQuestionNumber": 62,
+          "part": "Mục 5: Khóa công khai: độ khó và Diffie-Hellman",
+          "question": "Thuật toán nào dựa trên phân tích thừa số, khác với các thuật toán còn lại?",
+          "options": [
+            {
+              "id": "A",
+              "text": "RSA"
+            },
+            {
+              "id": "B",
+              "text": "DSA"
+            },
+            {
+              "id": "C",
+              "text": "Diffie-Hellman"
+            },
+            {
+              "id": "D",
+              "text": "ElGamal"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: RSA."
+        },
+        {
+          "id": "q682",
+          "sourceQuestionNumber": 63,
+          "part": "Mục 5: Khóa công khai: độ khó và Diffie-Hellman",
+          "question": "Diffie-Hellman dễ bị tấn công kiểu nào?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Người đứng giữa (Man-in-the-middle), vì không xác thực hai bên"
+            },
+            {
+              "id": "B",
+              "text": "Vét cạn, vì khóa 56 bit"
+            },
+            {
+              "id": "C",
+              "text": "DoS, vì dùng khóa ngắn"
+            },
+            {
+              "id": "D",
+              "text": "Phishing, vì dùng email"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Người đứng giữa (Man-in-the-middle), vì không xác thực hai bên."
+        },
+        {
+          "id": "q683",
+          "sourceQuestionNumber": 64,
+          "part": "Mục 5: Khóa công khai: độ khó và Diffie-Hellman",
+          "question": "Cách khắc phục điểm yếu của Diffie-Hellman là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Dùng khóa đối xứng ngắn hơn"
+            },
+            {
+              "id": "B",
+              "text": "Tăng tốc độ đường truyền"
+            },
+            {
+              "id": "C",
+              "text": "Tắt mã hóa trên đường truyền"
+            },
+            {
+              "id": "D",
+              "text": "Xác thực giá trị trao đổi bằng chữ ký số hoặc chứng chỉ"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Xác thực giá trị trao đổi bằng chữ ký số hoặc chứng chỉ."
+        },
+        {
+          "id": "q684",
+          "sourceQuestionNumber": 65,
+          "part": "Mục 5: Khóa công khai: độ khó và Diffie-Hellman",
+          "question": "Diffie-Hellman có dùng để mã hóa dữ liệu không?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Có, mã hóa mọi loại dữ liệu"
+            },
+            {
+              "id": "B",
+              "text": "Không, chỉ dùng để ký số"
+            },
+            {
+              "id": "C",
+              "text": "Có, chỉ mã hóa dữ liệu văn bản"
+            },
+            {
+              "id": "D",
+              "text": "Không, chỉ dùng để thỏa thuận khóa"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Không, chỉ dùng để thỏa thuận khóa."
+        },
+        {
+          "id": "q685",
+          "sourceQuestionNumber": 66,
+          "part": "Mục 6: Lỗi, tấn công và biện pháp phòng chống",
+          "question": "Tràn bộ đệm là lỗi:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Chèn mã script vào trang web"
+            },
+            {
+              "id": "B",
+              "text": "Lợi dụng phiên đăng nhập để gửi yêu cầu giả"
+            },
+            {
+              "id": "C",
+              "text": "Chèn lệnh SQL vào ô nhập liệu"
+            },
+            {
+              "id": "D",
+              "text": "Ghi quá vùng nhớ được cấp"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Ghi quá vùng nhớ được cấp."
+        },
+        {
+          "id": "q686",
+          "sourceQuestionNumber": 67,
+          "part": "Mục 6: Lỗi, tấn công và biện pháp phòng chống",
+          "question": "Biện pháp phòng chống tràn bộ đệm là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Mã hóa bằng HTTPS"
+            },
+            {
+              "id": "B",
+              "text": "Truy vấn tham số hóa"
+            },
+            {
+              "id": "C",
+              "text": "Token chống CSRF"
+            },
+            {
+              "id": "D",
+              "text": "Kiểm tra độ dài, dùng hàm an toàn, stack canary, DEP, ASLR"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Kiểm tra độ dài, dùng hàm an toàn, stack canary, DEP, ASLR."
+        },
+        {
+          "id": "q687",
+          "sourceQuestionNumber": 68,
+          "part": "Mục 6: Lỗi, tấn công và biện pháp phòng chống",
+          "question": "SQL injection là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Chèn lệnh SQL vào ô nhập liệu"
+            },
+            {
+              "id": "B",
+              "text": "Ghi quá vùng nhớ được cấp"
+            },
+            {
+              "id": "C",
+              "text": "Chèn mã script vào trang web"
+            },
+            {
+              "id": "D",
+              "text": "Giả địa chỉ nguồn của gói tin"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Chèn lệnh SQL vào ô nhập liệu."
+        },
+        {
+          "id": "q688",
+          "sourceQuestionNumber": 69,
+          "part": "Mục 6: Lỗi, tấn công và biện pháp phòng chống",
+          "question": "Biện pháp phòng chống SQL injection là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Token chống CSRF"
+            },
+            {
+              "id": "B",
+              "text": "Stack canary, ASLR"
+            },
+            {
+              "id": "C",
+              "text": "Truy vấn tham số hóa (prepared statement), kiểm tra đầu vào"
+            },
+            {
+              "id": "D",
+              "text": "Lọc gói ở router"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Truy vấn tham số hóa (prepared statement), kiểm tra đầu vào."
+        },
+        {
+          "id": "q689",
+          "sourceQuestionNumber": 70,
+          "part": "Mục 6: Lỗi, tấn công và biện pháp phòng chống",
+          "question": "XSS là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Chèn mã script vào trang web"
+            },
+            {
+              "id": "B",
+              "text": "Chèn lệnh SQL vào ô nhập liệu"
+            },
+            {
+              "id": "C",
+              "text": "Chen giữa hai bên để đọc và sửa dữ liệu"
+            },
+            {
+              "id": "D",
+              "text": "Làm cạn tài nguyên máy chủ"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Chèn mã script vào trang web."
+        },
+        {
+          "id": "q690",
+          "sourceQuestionNumber": 71,
+          "part": "Mục 6: Lỗi, tấn công và biện pháp phòng chống",
+          "question": "Biện pháp phòng chống XSS là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Cookie SameSite"
+            },
+            {
+              "id": "B",
+              "text": "Truy vấn tham số hóa"
+            },
+            {
+              "id": "C",
+              "text": "SYN cookies"
+            },
+            {
+              "id": "D",
+              "text": "Lọc đầu vào, mã hóa đầu ra"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Lọc đầu vào, mã hóa đầu ra."
+        },
+        {
+          "id": "q691",
+          "sourceQuestionNumber": 72,
+          "part": "Mục 6: Lỗi, tấn công và biện pháp phòng chống",
+          "question": "CSRF là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Chèn mã script vào trang web"
+            },
+            {
+              "id": "B",
+              "text": "Thử lần lượt mọi mật khẩu"
+            },
+            {
+              "id": "C",
+              "text": "Giả địa chỉ nguồn"
+            },
+            {
+              "id": "D",
+              "text": "Lợi dụng phiên đăng nhập để gửi yêu cầu giả"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Lợi dụng phiên đăng nhập để gửi yêu cầu giả."
+        },
+        {
+          "id": "q692",
+          "sourceQuestionNumber": 73,
+          "part": "Mục 6: Lỗi, tấn công và biện pháp phòng chống",
+          "question": "Biện pháp phòng chống CSRF là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Lọc đầu vào, mã hóa đầu ra"
+            },
+            {
+              "id": "B",
+              "text": "Token chống CSRF, cookie SameSite"
+            },
+            {
+              "id": "C",
+              "text": "Chứng chỉ số, TLS"
+            },
+            {
+              "id": "D",
+              "text": "Giới hạn tốc độ, tường lửa"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Token chống CSRF, cookie SameSite."
+        },
+        {
+          "id": "q693",
+          "sourceQuestionNumber": 74,
+          "part": "Mục 6: Lỗi, tấn công và biện pháp phòng chống",
+          "question": "Biện pháp phòng chống DoS/DDoS là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Token chống CSRF"
+            },
+            {
+              "id": "B",
+              "text": "Truy vấn tham số hóa"
+            },
+            {
+              "id": "C",
+              "text": "Mã hóa HTTPS"
+            },
+            {
+              "id": "D",
+              "text": "Tường lửa, lọc gói, giới hạn tốc độ, IDS/IPS"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Tường lửa, lọc gói, giới hạn tốc độ, IDS/IPS."
+        },
+        {
+          "id": "q694",
+          "sourceQuestionNumber": 75,
+          "part": "Mục 6: Lỗi, tấn công và biện pháp phòng chống",
+          "question": "SYN flood là tấn công:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Chặn đọc gói tin trên mạng"
+            },
+            {
+              "id": "B",
+              "text": "Giả địa chỉ nguồn để vượt tường lửa"
+            },
+            {
+              "id": "C",
+              "text": "Chèn lệnh SQL vào ô nhập liệu"
+            },
+            {
+              "id": "D",
+              "text": "Gửi SYN mà không hoàn tất bắt tay"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Gửi SYN mà không hoàn tất bắt tay."
+        },
+        {
+          "id": "q695",
+          "sourceQuestionNumber": 76,
+          "part": "Mục 6: Lỗi, tấn công và biện pháp phòng chống",
+          "question": "Biện pháp phòng chống SYN flood là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "SYN cache, SYN cookies, giảm thời gian chờ"
+            },
+            {
+              "id": "B",
+              "text": "Chứng chỉ số"
+            },
+            {
+              "id": "C",
+              "text": "Prepared statement"
+            },
+            {
+              "id": "D",
+              "text": "Token chống CSRF"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: SYN cache, SYN cookies, giảm thời gian chờ."
+        },
+        {
+          "id": "q696",
+          "sourceQuestionNumber": 77,
+          "part": "Mục 6: Lỗi, tấn công và biện pháp phòng chống",
+          "question": "Vét cạn mật khẩu là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Nghe lén mật khẩu trên đường truyền"
+            },
+            {
+              "id": "B",
+              "text": "Thử lần lượt mọi mật khẩu"
+            },
+            {
+              "id": "C",
+              "text": "Chèn mã vào ô đăng nhập"
+            },
+            {
+              "id": "D",
+              "text": "Lừa người dùng tiết lộ mật khẩu qua email"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Thử lần lượt mọi mật khẩu."
+        },
+        {
+          "id": "q697",
+          "sourceQuestionNumber": 78,
+          "part": "Mục 6: Lỗi, tấn công và biện pháp phòng chống",
+          "question": "Biện pháp phòng chống vét cạn mật khẩu là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Token chống CSRF"
+            },
+            {
+              "id": "B",
+              "text": "Mã hóa HTTPS"
+            },
+            {
+              "id": "C",
+              "text": "Lọc gói ở router"
+            },
+            {
+              "id": "D",
+              "text": "Mật khẩu mạnh, khóa tài khoản sau nhiều lần sai, xác thực đa yếu tố"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Mật khẩu mạnh, khóa tài khoản sau nhiều lần sai, xác thực đa yếu tố."
+        },
+        {
+          "id": "q698",
+          "sourceQuestionNumber": 79,
+          "part": "Mục 6: Lỗi, tấn công và biện pháp phòng chống",
+          "question": "Nghe lén (sniffing) là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Chèn mã độc vào hệ thống"
+            },
+            {
+              "id": "B",
+              "text": "Làm cạn tài nguyên"
+            },
+            {
+              "id": "C",
+              "text": "Lừa người dùng tiết lộ thông tin"
+            },
+            {
+              "id": "D",
+              "text": "Chặn đọc gói tin"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Chặn đọc gói tin."
+        },
+        {
+          "id": "q699",
+          "sourceQuestionNumber": 80,
+          "part": "Mục 6: Lỗi, tấn công và biện pháp phòng chống",
+          "question": "Biện pháp phòng chống nghe lén là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Truy vấn tham số hóa"
+            },
+            {
+              "id": "B",
+              "text": "Lọc đầu vào"
+            },
+            {
+              "id": "C",
+              "text": "Giới hạn tốc độ"
+            },
+            {
+              "id": "D",
+              "text": "Mã hóa (HTTPS, VPN, SSH)"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Mã hóa (HTTPS, VPN, SSH)."
+        },
+        {
+          "id": "q700",
+          "sourceQuestionNumber": 81,
+          "part": "Mục 6: Lỗi, tấn công và biện pháp phòng chống",
+          "question": "Tấn công người đứng giữa (MITM) là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Thử lần lượt mọi mật khẩu"
+            },
+            {
+              "id": "B",
+              "text": "Chèn lệnh SQL vào ô nhập liệu"
+            },
+            {
+              "id": "C",
+              "text": "Gửi hàng loạt gói SYN"
+            },
+            {
+              "id": "D",
+              "text": "Chen giữa hai bên để đọc, sửa dữ liệu"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Chen giữa hai bên để đọc, sửa dữ liệu."
+        },
+        {
+          "id": "q701",
+          "sourceQuestionNumber": 82,
+          "part": "Mục 6: Lỗi, tấn công và biện pháp phòng chống",
+          "question": "Biện pháp phòng chống MITM là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Cookie SameSite"
+            },
+            {
+              "id": "B",
+              "text": "Chứng chỉ số, chữ ký số, TLS"
+            },
+            {
+              "id": "C",
+              "text": "Stack canary"
+            },
+            {
+              "id": "D",
+              "text": "Prepared statement"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Chứng chỉ số, chữ ký số, TLS."
+        },
+        {
+          "id": "q702",
+          "sourceQuestionNumber": 83,
+          "part": "Mục 6: Lỗi, tấn công và biện pháp phòng chống",
+          "question": "Giả mạo IP (spoofing) là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Chèn mã script vào trang web"
+            },
+            {
+              "id": "B",
+              "text": "Ghi quá vùng nhớ"
+            },
+            {
+              "id": "C",
+              "text": "Giả địa chỉ nguồn"
+            },
+            {
+              "id": "D",
+              "text": "Thử mọi mật khẩu"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Giả địa chỉ nguồn."
+        },
+        {
+          "id": "q703",
+          "sourceQuestionNumber": 84,
+          "part": "Mục 6: Lỗi, tấn công và biện pháp phòng chống",
+          "question": "Biện pháp phòng chống giả mạo IP là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Mật khẩu mạnh"
+            },
+            {
+              "id": "B",
+              "text": "Token chống CSRF"
+            },
+            {
+              "id": "C",
+              "text": "Lọc gói ở router, tường lửa"
+            },
+            {
+              "id": "D",
+              "text": "Lọc đầu vào, mã hóa đầu ra"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Lọc gói ở router, tường lửa."
+        },
+        {
+          "id": "q704",
+          "sourceQuestionNumber": 85,
+          "part": "Mục 6: Lỗi, tấn công và biện pháp phòng chống",
+          "question": "Biện pháp phòng chống phishing là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Giới hạn tốc độ"
+            },
+            {
+              "id": "B",
+              "text": "Truy vấn tham số hóa"
+            },
+            {
+              "id": "C",
+              "text": "Đào tạo người dùng, lọc email, kiểm tra địa chỉ web"
+            },
+            {
+              "id": "D",
+              "text": "Stack canary, ASLR"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Đào tạo người dùng, lọc email, kiểm tra địa chỉ web."
+        },
+        {
+          "id": "q705",
+          "sourceQuestionNumber": 86,
+          "part": "Mục 6: Lỗi, tấn công và biện pháp phòng chống",
+          "question": "Biện pháp phòng chống mã độc (virus, sâu, trojan) là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Phần mềm diệt virus, cập nhật bản vá, không mở tệp lạ"
+            },
+            {
+              "id": "B",
+              "text": "Prepared statement"
+            },
+            {
+              "id": "C",
+              "text": "Token chống CSRF"
+            },
+            {
+              "id": "D",
+              "text": "Cookie SameSite"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Phần mềm diệt virus, cập nhật bản vá, không mở tệp lạ."
+        },
+        {
+          "id": "q706",
+          "sourceQuestionNumber": 87,
+          "part": "Mục 6: Lỗi, tấn công và biện pháp phòng chống",
+          "question": "Với lỗi do lập trình (tràn bộ đệm, SQL injection, XSS), nên chọn biện pháp nào?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Kiểm tra đầu vào, kiểm tra mã nguồn"
+            },
+            {
+              "id": "B",
+              "text": "Tăng băng thông"
+            },
+            {
+              "id": "C",
+              "text": "Đào tạo người dùng"
+            },
+            {
+              "id": "D",
+              "text": "Mã hóa đường truyền"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Kiểm tra đầu vào, kiểm tra mã nguồn."
+        },
+        {
+          "id": "q707",
+          "sourceQuestionNumber": 88,
+          "part": "Mục 6: Lỗi, tấn công và biện pháp phòng chống",
+          "question": "Với tấn công trên đường truyền (nghe lén, MITM), nên chọn biện pháp nào?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Mã hóa, chứng chỉ"
+            },
+            {
+              "id": "B",
+              "text": "Đào tạo người dùng"
+            },
+            {
+              "id": "C",
+              "text": "Kiểm tra mã nguồn"
+            },
+            {
+              "id": "D",
+              "text": "Truy vấn tham số hóa"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Mã hóa, chứng chỉ."
+        },
+        {
+          "id": "q708",
+          "sourceQuestionNumber": 89,
+          "part": "Mục 6: Lỗi, tấn công và biện pháp phòng chống",
+          "question": "Với tấn công đánh vào con người (phishing), nên chọn biện pháp nào?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Kiểm tra mã nguồn"
+            },
+            {
+              "id": "B",
+              "text": "Đào tạo người dùng"
+            },
+            {
+              "id": "C",
+              "text": "Stack canary"
+            },
+            {
+              "id": "D",
+              "text": "Mã hóa đường truyền"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Đào tạo người dùng."
+        },
+        {
+          "id": "q709",
+          "sourceQuestionNumber": 90,
+          "part": "Mục 7: Công cụ an toàn thông tin",
+          "question": "Nessus và OpenVAS dùng để:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Quét lỗ hổng"
+            },
+            {
+              "id": "B",
+              "text": "Bắt và phân tích gói tin"
+            },
+            {
+              "id": "C",
+              "text": "Phá mật khẩu"
+            },
+            {
+              "id": "D",
+              "text": "Quét cổng, dịch vụ"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Quét lỗ hổng."
+        },
+        {
+          "id": "q710",
+          "sourceQuestionNumber": 91,
+          "part": "Mục 7: Công cụ an toàn thông tin",
+          "question": "Nmap dùng để:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Quét cổng, dịch vụ"
+            },
+            {
+              "id": "B",
+              "text": "Phát hiện xâm nhập"
+            },
+            {
+              "id": "C",
+              "text": "Quét lỗ hổng ứng dụng web"
+            },
+            {
+              "id": "D",
+              "text": "Khai thác lỗ hổng"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Quét cổng, dịch vụ."
+        },
+        {
+          "id": "q711",
+          "sourceQuestionNumber": 92,
+          "part": "Mục 7: Công cụ an toàn thông tin",
+          "question": "Wireshark và tcpdump dùng để:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Bắt và phân tích gói tin"
+            },
+            {
+              "id": "B",
+              "text": "Quét cổng"
+            },
+            {
+              "id": "C",
+              "text": "Phá mật khẩu"
+            },
+            {
+              "id": "D",
+              "text": "Khai thác lỗ hổng"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Bắt và phân tích gói tin."
+        },
+        {
+          "id": "q712",
+          "sourceQuestionNumber": 93,
+          "part": "Mục 7: Công cụ an toàn thông tin",
+          "question": "Metasploit dùng để:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Khai thác lỗ hổng"
+            },
+            {
+              "id": "B",
+              "text": "Quét cổng"
+            },
+            {
+              "id": "C",
+              "text": "Phát hiện xâm nhập"
+            },
+            {
+              "id": "D",
+              "text": "Bắt gói tin"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Khai thác lỗ hổng."
+        },
+        {
+          "id": "q713",
+          "sourceQuestionNumber": 94,
+          "part": "Mục 7: Công cụ an toàn thông tin",
+          "question": "John the Ripper và Hashcat dùng để:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Phát hiện xâm nhập"
+            },
+            {
+              "id": "B",
+              "text": "Phá mật khẩu"
+            },
+            {
+              "id": "C",
+              "text": "Quét lỗ hổng"
+            },
+            {
+              "id": "D",
+              "text": "Bắt gói tin"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Phá mật khẩu."
+        },
+        {
+          "id": "q714",
+          "sourceQuestionNumber": 95,
+          "part": "Mục 7: Công cụ an toàn thông tin",
+          "question": "Snort là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Công cụ phát hiện xâm nhập (IDS)"
+            },
+            {
+              "id": "B",
+              "text": "Công cụ khai thác lỗ hổng"
+            },
+            {
+              "id": "C",
+              "text": "Công cụ phá mật khẩu"
+            },
+            {
+              "id": "D",
+              "text": "Công cụ quét lỗ hổng"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Công cụ phát hiện xâm nhập (IDS)."
+        },
+        {
+          "id": "q715",
+          "sourceQuestionNumber": 96,
+          "part": "Mục 7: Công cụ an toàn thông tin",
+          "question": "Công cụ nào chuyên quét lỗ hổng ứng dụng web?",
+          "options": [
+            {
+              "id": "A",
+              "text": "IBM AppScan, Acunetix, Burp Suite, OWASP ZAP"
+            },
+            {
+              "id": "B",
+              "text": "Nessus"
+            },
+            {
+              "id": "C",
+              "text": "Nmap"
+            },
+            {
+              "id": "D",
+              "text": "Microsoft Baseline Security Analyzer"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: IBM AppScan, Acunetix, Burp Suite, OWASP ZAP."
+        },
+        {
+          "id": "q716",
+          "sourceQuestionNumber": 97,
+          "part": "Mục 7: Công cụ an toàn thông tin",
+          "question": "Nessus chuyên quét:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Cấu hình và bản vá của Windows"
+            },
+            {
+              "id": "B",
+              "text": "Lỗ hổng ứng dụng web"
+            },
+            {
+              "id": "C",
+              "text": "Cổng và dịch vụ mạng"
+            },
+            {
+              "id": "D",
+              "text": "Lỗ hổng hệ thống, mạng, máy chủ"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Lỗ hổng hệ thống, mạng, máy chủ."
+        },
+        {
+          "id": "q717",
+          "sourceQuestionNumber": 98,
+          "part": "Mục 7: Công cụ an toàn thông tin",
+          "question": "Microsoft Baseline Security Analyzer (MBSA) chuyên kiểm tra:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Gói tin trên mạng"
+            },
+            {
+              "id": "B",
+              "text": "Lỗ hổng ứng dụng web"
+            },
+            {
+              "id": "C",
+              "text": "Cổng và dịch vụ mạng"
+            },
+            {
+              "id": "D",
+              "text": "Cấu hình, bản vá của Windows"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Đáp án D đúng: Cấu hình, bản vá của Windows."
+        },
+        {
+          "id": "q718",
+          "sourceQuestionNumber": 99,
+          "part": "Mục 8: Kiến trúc hệ bảo mật cơ sở dữ liệu",
+          "question": "Kiến trúc hệ bảo mật cơ sở dữ liệu gồm bao nhiêu thành phần?",
+          "options": [
+            {
+              "id": "A",
+              "text": "7"
+            },
+            {
+              "id": "B",
+              "text": "5"
+            },
+            {
+              "id": "C",
+              "text": "8"
+            },
+            {
+              "id": "D",
+              "text": "6"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: 7."
+        },
+        {
+          "id": "q719",
+          "sourceQuestionNumber": 100,
+          "part": "Mục 8: Kiến trúc hệ bảo mật cơ sở dữ liệu",
+          "question": "Thành phần nào lấy dữ liệu từ lệnh INSERT, UPDATE để mã hóa?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Triggers"
+            },
+            {
+              "id": "B",
+              "text": "Management Console"
+            },
+            {
+              "id": "C",
+              "text": "Security Database"
+            },
+            {
+              "id": "D",
+              "text": "Views"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Triggers."
+        },
+        {
+          "id": "q720",
+          "sourceQuestionNumber": 101,
+          "part": "Mục 8: Kiến trúc hệ bảo mật cơ sở dữ liệu",
+          "question": "Thành phần nào lấy dữ liệu từ lệnh SELECT để giải mã?",
+          "options": [
+            {
+              "id": "A",
+              "text": "Security Services"
+            },
+            {
+              "id": "B",
+              "text": "Triggers"
+            },
+            {
+              "id": "C",
+              "text": "Views"
+            },
+            {
+              "id": "D",
+              "text": "Extended Stored Procedures"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Views."
+        },
+        {
+          "id": "q721",
+          "sourceQuestionNumber": 102,
+          "part": "Mục 8: Kiến trúc hệ bảo mật cơ sở dữ liệu",
+          "question": "Extended Stored Procedures có vai trò:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Soạn chính sách bảo mật"
+            },
+            {
+              "id": "B",
+              "text": "Được Trigger, View gọi để kích hoạt dịch vụ mã hóa, giải mã"
+            },
+            {
+              "id": "C",
+              "text": "Bảo vệ khóa trong Security Database"
+            },
+            {
+              "id": "D",
+              "text": "Lưu chính sách bảo mật và khóa giải mã"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Được Trigger, View gọi để kích hoạt dịch vụ mã hóa, giải mã."
+        },
+        {
+          "id": "q722",
+          "sourceQuestionNumber": 103,
+          "part": "Mục 8: Kiến trúc hệ bảo mật cơ sở dữ liệu",
+          "question": "Database Policy Enforcing Module có vai trò:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Thực hiện mã hóa và giải mã"
+            },
+            {
+              "id": "B",
+              "text": "Lưu chính sách bảo mật và khóa giải mã"
+            },
+            {
+              "id": "C",
+              "text": "Thực thi chính sách: kiểm tra yêu cầu có được phép không"
+            },
+            {
+              "id": "D",
+              "text": "Soạn thảo chính sách bảo mật"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Thực thi chính sách: kiểm tra yêu cầu có được phép không."
+        },
+        {
+          "id": "q723",
+          "sourceQuestionNumber": 104,
+          "part": "Mục 8: Kiến trúc hệ bảo mật cơ sở dữ liệu",
+          "question": "Security Database có vai trò:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Lưu chính sách bảo mật và khóa giải mã"
+            },
+            {
+              "id": "B",
+              "text": "Bảo vệ khóa giải mã"
+            },
+            {
+              "id": "C",
+              "text": "Lấy dữ liệu từ lệnh SELECT để giải mã"
+            },
+            {
+              "id": "D",
+              "text": "Soạn chính sách bảo mật"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Đáp án A đúng: Lưu chính sách bảo mật và khóa giải mã."
+        },
+        {
+          "id": "q724",
+          "sourceQuestionNumber": 105,
+          "part": "Mục 8: Kiến trúc hệ bảo mật cơ sở dữ liệu",
+          "question": "Security Services có vai trò:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Lưu chính sách bảo mật"
+            },
+            {
+              "id": "B",
+              "text": "Soạn chính sách bảo mật"
+            },
+            {
+              "id": "C",
+              "text": "Thực hiện mã hóa, giải mã và bảo vệ khóa"
+            },
+            {
+              "id": "D",
+              "text": "Lấy dữ liệu từ lệnh INSERT để mã hóa"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Thực hiện mã hóa, giải mã và bảo vệ khóa."
+        },
+        {
+          "id": "q725",
+          "sourceQuestionNumber": 106,
+          "part": "Mục 8: Kiến trúc hệ bảo mật cơ sở dữ liệu",
+          "question": "Management Console (Management Program) có vai trò:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Lưu khóa giải mã"
+            },
+            {
+              "id": "B",
+              "text": "Thực hiện mã hóa và giải mã"
+            },
+            {
+              "id": "C",
+              "text": "Soạn chính sách, cập nhật Security Database, chọn trường cần bảo vệ"
+            },
+            {
+              "id": "D",
+              "text": "Thực thi chính sách khi có yêu cầu"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Soạn chính sách, cập nhật Security Database, chọn trường cần bảo vệ. Mẹo: Database thì lưu, View đi với SELECT, Service thì bảo vệ khóa, Management thì soạn chính sách."
+        },
+        {
+          "id": "q726",
+          "sourceQuestionNumber": 107,
+          "part": "Mục 9: Phân biệt an toàn máy tính, mạng, Internet",
+          "question": "An toàn máy tính (computer security) là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Bảo vệ dữ liệu khi truyền trên tập các mạng liên kết với nhau"
+            },
+            {
+              "id": "B",
+              "text": "Phần mềm quét lỗ hổng"
+            },
+            {
+              "id": "C",
+              "text": "Tập hợp công cụ bảo vệ dữ liệu và chống hacker"
+            },
+            {
+              "id": "D",
+              "text": "Các phương tiện bảo vệ dữ liệu khi truyền trên mạng"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Tập hợp công cụ bảo vệ dữ liệu và chống hacker."
+        },
+        {
+          "id": "q727",
+          "sourceQuestionNumber": 108,
+          "part": "Mục 9: Phân biệt an toàn máy tính, mạng, Internet",
+          "question": "An toàn mạng (network security) là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Tập hợp công cụ bảo vệ dữ liệu và chống hacker"
+            },
+            {
+              "id": "B",
+              "text": "Bảo vệ dữ liệu khi truyền trên tập các mạng liên kết với nhau"
+            },
+            {
+              "id": "C",
+              "text": "Các phương tiện bảo vệ dữ liệu khi truyền trên mạng"
+            },
+            {
+              "id": "D",
+              "text": "Phần mềm chống virus"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Đáp án C đúng: Các phương tiện bảo vệ dữ liệu khi truyền trên mạng."
+        },
+        {
+          "id": "q728",
+          "sourceQuestionNumber": 109,
+          "part": "Mục 9: Phân biệt an toàn máy tính, mạng, Internet",
+          "question": "An toàn Internet (internet security) là:",
+          "options": [
+            {
+              "id": "A",
+              "text": "Tập hợp công cụ bảo vệ dữ liệu và chống hacker"
+            },
+            {
+              "id": "B",
+              "text": "Bảo vệ dữ liệu khi truyền trên tập các mạng liên kết với nhau"
+            },
+            {
+              "id": "C",
+              "text": "Các phương tiện bảo vệ dữ liệu khi truyền trên một mạng"
+            },
+            {
+              "id": "D",
+              "text": "Mã hóa dữ liệu lưu trên ổ cứng"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Đáp án B đúng: Bảo vệ dữ liệu khi truyền trên tập các mạng liên kết với nhau. Mẹo: có \"hacker\" là an toàn máy tính; có \"tập các mạng liên kết\" là an toàn Internet; còn lại là an toàn mạng."
         }
       ]
     }
